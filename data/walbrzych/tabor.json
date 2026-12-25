@@ -1,0 +1,4405 @@
+{
+  "MZUK": {
+    "01": [
+      {
+        "licensePlate": "DB 4501L",
+        "driveType": "wodór",
+        "productionYear": 2024,
+        "hasWiFi": true,
+        "hasUSB": true,
+        "hasAC": true,
+        "model": "Solaris Urbino IV 12 hydrogen",
+        "isArchived": false,
+        "status": "inOperation",
+        "equipmentSourceUrl": "https://mzuk.com.pl/komunikacja-miejska/autobusy-wodorowe/",
+        "builtDate": "2024",
+        "since": "2024"
+      }
+    ],
+    "02": [
+      {
+        "licensePlate": "DB 4502L",
+        "driveType": "wodór",
+        "productionYear": 2024,
+        "hasWiFi": true,
+        "hasUSB": true,
+        "hasAC": true,
+        "model": "Solaris Urbino IV 12 hydrogen",
+        "isArchived": false,
+        "status": "inOperation",
+        "equipmentSourceUrl": "https://mzuk.com.pl/komunikacja-miejska/autobusy-wodorowe/",
+        "builtDate": "2024",
+        "since": "2024"
+      }
+    ],
+    "03": [
+      {
+        "licensePlate": "DB 4503L",
+        "driveType": "wodór",
+        "productionYear": 2024,
+        "hasWiFi": true,
+        "hasUSB": true,
+        "hasAC": true,
+        "model": "Solaris Urbino IV 12 hydrogen",
+        "isArchived": false,
+        "status": "inOperation",
+        "equipmentSourceUrl": "https://mzuk.com.pl/komunikacja-miejska/autobusy-wodorowe/",
+        "builtDate": "2024",
+        "since": "2024"
+      }
+    ],
+    "04": [
+      {
+        "licensePlate": "DB 4504L",
+        "driveType": "wodór",
+        "productionYear": 2024,
+        "hasWiFi": true,
+        "hasUSB": true,
+        "hasAC": true,
+        "model": "Solaris Urbino IV 12 hydrogen",
+        "isArchived": false,
+        "status": "inOperation",
+        "equipmentSourceUrl": "https://mzuk.com.pl/komunikacja-miejska/autobusy-wodorowe/",
+        "builtDate": "2024",
+        "since": "2024"
+      }
+    ],
+    "05": [
+      {
+        "licensePlate": "DB 4505L",
+        "driveType": "wodór",
+        "productionYear": 2024,
+        "hasWiFi": true,
+        "hasUSB": true,
+        "hasAC": true,
+        "model": "Solaris Urbino IV 12 hydrogen",
+        "isArchived": false,
+        "status": "inOperation",
+        "equipmentSourceUrl": "https://mzuk.com.pl/komunikacja-miejska/autobusy-wodorowe/",
+        "builtDate": "2024",
+        "since": "2024"
+      }
+    ],
+    "06": [
+      {
+        "licensePlate": "DB 4506L",
+        "driveType": "wodór",
+        "productionYear": 2024,
+        "hasWiFi": true,
+        "hasUSB": true,
+        "hasAC": true,
+        "model": "Solaris Urbino IV 12 hydrogen",
+        "isArchived": false,
+        "status": "inOperation",
+        "equipmentSourceUrl": "https://mzuk.com.pl/komunikacja-miejska/autobusy-wodorowe/",
+        "builtDate": "2024",
+        "since": "2024"
+      }
+    ],
+    "07": [
+      {
+        "licensePlate": "DB 4507L",
+        "driveType": "wodór",
+        "productionYear": 2024,
+        "hasWiFi": true,
+        "hasUSB": true,
+        "hasAC": true,
+        "model": "Solaris Urbino IV 12 hydrogen",
+        "isArchived": false,
+        "status": "inOperation",
+        "equipmentSourceUrl": "https://mzuk.com.pl/komunikacja-miejska/autobusy-wodorowe/",
+        "builtDate": "2024",
+        "since": "2024"
+      }
+    ],
+    "08": [
+      {
+        "licensePlate": "DB 4508L",
+        "driveType": "wodór",
+        "productionYear": 2024,
+        "hasWiFi": true,
+        "hasUSB": true,
+        "hasAC": true,
+        "model": "Solaris Urbino IV 12 hydrogen",
+        "isArchived": false,
+        "status": "inOperation",
+        "equipmentSourceUrl": "https://mzuk.com.pl/komunikacja-miejska/autobusy-wodorowe/",
+        "builtDate": "2024",
+        "since": "2024"
+      }
+    ],
+    "09": [
+      {
+        "licensePlate": "DB 4509L",
+        "driveType": "wodór",
+        "productionYear": 2024,
+        "hasWiFi": true,
+        "hasUSB": true,
+        "hasAC": true,
+        "model": "Solaris Urbino IV 12 hydrogen",
+        "isArchived": false,
+        "status": "inOperation",
+        "equipmentSourceUrl": "https://mzuk.com.pl/komunikacja-miejska/autobusy-wodorowe/",
+        "builtDate": "2024",
+        "since": "2024"
+      }
+    ],
+    "10": [
+      {
+        "licensePlate": "DB 4510L",
+        "driveType": "wodór",
+        "productionYear": 2024,
+        "hasWiFi": true,
+        "hasUSB": true,
+        "hasAC": true,
+        "model": "Solaris Urbino IV 12 hydrogen",
+        "isArchived": false,
+        "status": "inOperation",
+        "equipmentSourceUrl": "https://mzuk.com.pl/komunikacja-miejska/autobusy-wodorowe/",
+        "builtDate": "2024",
+        "since": "2024"
+      },
+      {
+        "licensePlate": "DB 18630",
+        "driveType": "diesel",
+        "productionYear": 2002,
+        "hasWiFi": null,
+        "hasUSB": null,
+        "hasAC": null,
+        "model": "Kapena Thesi City",
+        "isArchived": true,
+        "status": "transferredToAnotherCity",
+        "equipmentSourceUrl": null,
+        "serialNumber": "370421",
+        "builtDate": "2002",
+        "since": "2011",
+        "remarks": "2011 ex MPK. 2014 to Tarnów, KT 99718"
+      }
+    ],
+    "11": [
+      {
+        "licensePlate": "DB 4511L",
+        "driveType": "wodór",
+        "productionYear": 2024,
+        "hasWiFi": true,
+        "hasUSB": true,
+        "hasAC": true,
+        "model": "Solaris Urbino IV 12 hydrogen",
+        "isArchived": false,
+        "status": "inOperation",
+        "equipmentSourceUrl": "https://mzuk.com.pl/komunikacja-miejska/autobusy-wodorowe/",
+        "builtDate": "2024",
+        "since": "2024"
+      }
+    ],
+    "12": [
+      {
+        "licensePlate": "DB 4512L",
+        "driveType": "wodór",
+        "productionYear": 2024,
+        "hasWiFi": true,
+        "hasUSB": true,
+        "hasAC": true,
+        "model": "Solaris Urbino IV 12 hydrogen",
+        "isArchived": false,
+        "status": "inOperation",
+        "equipmentSourceUrl": "https://mzuk.com.pl/komunikacja-miejska/autobusy-wodorowe/",
+        "builtDate": "2024",
+        "since": "2024"
+      },
+      {
+        "licensePlate": "DB 10868",
+        "driveType": null,
+        "productionYear": 1994,
+        "hasWiFi": null,
+        "hasUSB": null,
+        "hasAC": null,
+        "model": "Volkswagen T4",
+        "isArchived": true,
+        "status": "transferredToAnotherCity",
+        "equipmentSourceUrl": null,
+        "serialNumber": "38874",
+        "builtDate": "1994",
+        "since": "2011",
+        "remarks": "2011 ex 3. 2012 to Wrocław, 1507; 2013 to DW 827RR"
+      }
+    ],
+    "13": [
+      {
+        "licensePlate": "DB 4513L",
+        "driveType": "wodór",
+        "productionYear": 2024,
+        "hasWiFi": true,
+        "hasUSB": true,
+        "hasAC": true,
+        "model": "Solaris Urbino IV 12 hydrogen",
+        "isArchived": false,
+        "status": "inOperation",
+        "equipmentSourceUrl": "https://mzuk.com.pl/komunikacja-miejska/autobusy-wodorowe/",
+        "builtDate": "2024",
+        "since": "2024"
+      },
+      {
+        "licensePlate": "DB 10810",
+        "driveType": null,
+        "productionYear": 1998,
+        "hasWiFi": null,
+        "hasUSB": null,
+        "hasAC": null,
+        "model": "Volkswagen T4",
+        "isArchived": true,
+        "status": "transferredToAnotherCity",
+        "equipmentSourceUrl": null,
+        "serialNumber": "28467",
+        "builtDate": "1998",
+        "since": "2011",
+        "remarks": "2011 ex . 2012 to Wrocław, 1505; 2013 to DW 828RR"
+      }
+    ],
+    "14": [
+      {
+        "licensePlate": "DB 4514L",
+        "driveType": "wodór",
+        "productionYear": 2024,
+        "hasWiFi": true,
+        "hasUSB": true,
+        "hasAC": true,
+        "model": "Solaris Urbino IV 12 hydrogen",
+        "isArchived": false,
+        "status": "inOperation",
+        "equipmentSourceUrl": "https://mzuk.com.pl/komunikacja-miejska/autobusy-wodorowe/",
+        "builtDate": "2024",
+        "since": "2024"
+      },
+      {
+        "licensePlate": "DB 10875",
+        "driveType": null,
+        "productionYear": 1998,
+        "hasWiFi": null,
+        "hasUSB": null,
+        "hasAC": null,
+        "model": "Volkswagen T4",
+        "isArchived": true,
+        "status": "transferredToAnotherCity",
+        "equipmentSourceUrl": null,
+        "serialNumber": "28460",
+        "builtDate": "1998",
+        "since": "2012",
+        "remarks": "2012 ex 5. 2012 to Wrocław, 1506; 2013 to DW 826RR"
+      }
+    ],
+    "15": [
+      {
+        "licensePlate": "DB 4515L",
+        "driveType": "wodór",
+        "productionYear": 2025,
+        "hasWiFi": true,
+        "hasUSB": true,
+        "hasAC": true,
+        "model": "Solaris Urbino IV 12 hydrogen",
+        "isArchived": false,
+        "status": "inOperation",
+        "equipmentSourceUrl": "https://mzuk.com.pl/komunikacja-miejska/autobusy-wodorowe/",
+        "serialNumber": "29378",
+        "builtDate": "2025",
+        "since": "07.2025"
+      }
+    ],
+    "16": [
+      {
+        "licensePlate": "DB 4516L",
+        "driveType": "wodór",
+        "productionYear": 2025,
+        "hasWiFi": true,
+        "hasUSB": true,
+        "hasAC": true,
+        "model": "Solaris Urbino IV 12 hydrogen",
+        "isArchived": false,
+        "status": "inOperation",
+        "equipmentSourceUrl": "https://mzuk.com.pl/komunikacja-miejska/autobusy-wodorowe/",
+        "serialNumber": "29379",
+        "builtDate": "2025",
+        "since": "07.2025"
+      }
+    ],
+    "17": [
+      {
+        "licensePlate": "DB 4517L",
+        "driveType": "wodór",
+        "productionYear": 2025,
+        "hasWiFi": true,
+        "hasUSB": true,
+        "hasAC": true,
+        "model": "Solaris Urbino IV 12 hydrogen",
+        "isArchived": false,
+        "status": "inOperation",
+        "equipmentSourceUrl": "https://mzuk.com.pl/komunikacja-miejska/autobusy-wodorowe/",
+        "serialNumber": "29380",
+        "builtDate": "2025",
+        "since": "07.2025"
+      }
+    ],
+    "18": [
+      {
+        "licensePlate": "DB 4518L",
+        "driveType": "wodór",
+        "productionYear": 2025,
+        "hasWiFi": true,
+        "hasUSB": true,
+        "hasAC": true,
+        "model": "Solaris Urbino IV 12 hydrogen",
+        "isArchived": false,
+        "status": "inOperation",
+        "equipmentSourceUrl": "https://mzuk.com.pl/komunikacja-miejska/autobusy-wodorowe/",
+        "serialNumber": "29381",
+        "builtDate": "2025",
+        "since": "07.2025"
+      }
+    ],
+    "19": [
+      {
+        "licensePlate": "DB 4519L",
+        "driveType": "wodór",
+        "productionYear": 2025,
+        "hasWiFi": true,
+        "hasUSB": true,
+        "hasAC": true,
+        "model": "Solaris Urbino IV 12 hydrogen",
+        "isArchived": false,
+        "status": "inOperation",
+        "equipmentSourceUrl": "https://mzuk.com.pl/komunikacja-miejska/autobusy-wodorowe/",
+        "serialNumber": "29382",
+        "builtDate": "2025",
+        "since": "07.2025"
+      }
+    ],
+    "20": [
+      {
+        "licensePlate": "DB 4520L",
+        "driveType": "wodór",
+        "productionYear": 2025,
+        "hasWiFi": true,
+        "hasUSB": true,
+        "hasAC": true,
+        "model": "Solaris Urbino IV 12 hydrogen",
+        "isArchived": false,
+        "status": "inOperation",
+        "equipmentSourceUrl": "https://mzuk.com.pl/komunikacja-miejska/autobusy-wodorowe/",
+        "serialNumber": "29383",
+        "builtDate": "2025",
+        "since": "07.2025"
+      }
+    ],
+    "21": [
+      {
+        "licensePlate": "DB 6521M",
+        "driveType": "wodór",
+        "productionYear": 2026,
+        "hasWiFi": null,
+        "hasUSB": true,
+        "hasAC": true,
+        "model": "Mercedes-Benz eCitaro FuelCell",
+        "isArchived": false,
+        "status": "inOperation",
+        "equipmentSourceUrl": "https://transinfo.pl/infobus/jutro-startuje-linia-30-z-walbrzycha-do-swiebodzic-debiut-mercedesow-citaro-fuel-cell/",
+        "serialNumber": "147927",
+        "builtDate": "2026",
+        "since": "30.11.2026"
+      }
+    ],
+    "22": [
+      {
+        "licensePlate": "DB 6522M",
+        "driveType": "wodór",
+        "productionYear": 2026,
+        "hasWiFi": null,
+        "hasUSB": true,
+        "hasAC": true,
+        "model": "Mercedes-Benz eCitaro FuelCell",
+        "isArchived": false,
+        "status": "inOperation",
+        "equipmentSourceUrl": "https://transinfo.pl/infobus/jutro-startuje-linia-30-z-walbrzycha-do-swiebodzic-debiut-mercedesow-citaro-fuel-cell/",
+        "serialNumber": "147933",
+        "builtDate": "2026",
+        "since": "30.11.2026"
+      }
+    ],
+    "23": [
+      {
+        "licensePlate": null,
+        "driveType": "wodór",
+        "productionYear": 2026,
+        "hasWiFi": null,
+        "hasUSB": true,
+        "hasAC": true,
+        "model": "Mercedes-Benz eCitaro FuelCell",
+        "isArchived": false,
+        "status": "notClearedForService",
+        "equipmentSourceUrl": "https://transinfo.pl/infobus/jutro-startuje-linia-30-z-walbrzycha-do-swiebodzic-debiut-mercedesow-citaro-fuel-cell/",
+        "builtDate": "2026"
+      }
+    ],
+    "201": [
+      {
+        "licensePlate": "DB 9601L",
+        "driveType": "diesel",
+        "productionYear": 2014,
+        "hasWiFi": null,
+        "hasUSB": null,
+        "hasAC": null,
+        "model": "Solaris Urbino III 12",
+        "isArchived": false,
+        "status": "inOperation",
+        "equipmentSourceUrl": null,
+        "serialNumber": "13933",
+        "builtDate": "2014",
+        "since": "2025",
+        "remarks": "2025 ex Nowy Sącz, LSR674 / KN 038LS; 2025 ex LS; 2025 ex Kraków, ---; 12.2024 ex Trieste, 1901 / ES-387PX"
+      }
+    ],
+    "202": [
+      {
+        "licensePlate": "DB 9602L",
+        "driveType": "diesel",
+        "productionYear": 2014,
+        "hasWiFi": null,
+        "hasUSB": null,
+        "hasAC": null,
+        "model": "Solaris Urbino III 12",
+        "isArchived": false,
+        "status": "inOperation",
+        "equipmentSourceUrl": null,
+        "serialNumber": "13937",
+        "builtDate": "2014",
+        "since": "2025",
+        "remarks": "2025 ex Nowy Sącz, LSR671 / KN 035LS; 2025 ex Kraków, ---; 12.2024 ex Trieste, 1905 / ES-390PX"
+      },
+      {
+        "licensePlate": "DB 11248",
+        "driveType": "diesel",
+        "productionYear": 1997,
+        "hasWiFi": null,
+        "hasUSB": null,
+        "hasAC": null,
+        "model": "Neoplan N4016TD (PL)",
+        "isArchived": true,
+        "status": "transferredToAnotherCity",
+        "equipmentSourceUrl": null,
+        "serialNumber": "1132",
+        "builtDate": "1997",
+        "since": "2011",
+        "remarks": "2011 ex MPK; 2001 ex WHA 0914. 2013 to Gliwice"
+      }
+    ],
+    "203": [
+      {
+        "licensePlate": "DB 9603L",
+        "driveType": "diesel",
+        "productionYear": 2014,
+        "hasWiFi": null,
+        "hasUSB": null,
+        "hasAC": null,
+        "model": "Solaris Urbino III 12",
+        "isArchived": false,
+        "status": "inOperation",
+        "equipmentSourceUrl": null,
+        "serialNumber": "13938",
+        "builtDate": "2014",
+        "since": "2025",
+        "remarks": "2025 ex Kraków, ---; 12.2024 ex Trieste, 1906 / ES-389PX; 2025 ex Nowy Sącz, LSR672 / KN 036LS"
+      }
+    ],
+    "204": [
+      {
+        "licensePlate": "DB 2004M",
+        "driveType": "diesel",
+        "productionYear": 2014,
+        "hasWiFi": null,
+        "hasUSB": null,
+        "hasAC": null,
+        "model": "Solaris Urbino III 12",
+        "isArchived": false,
+        "status": "inOperation",
+        "equipmentSourceUrl": null,
+        "serialNumber": "13935",
+        "builtDate": "2014",
+        "since": "12.2025",
+        "remarks": "2025 ex Nowy Sącz, LSR677 / KN 041LS; 2025 ex Kraków, ---; 12.2024 ex Trieste, 1903 / ES-388PX"
+      },
+      {
+        "licensePlate": null,
+        "driveType": "diesel",
+        "productionYear": 2014,
+        "hasWiFi": null,
+        "hasUSB": null,
+        "hasAC": null,
+        "model": "Mercedes-Benz Conecto II",
+        "isArchived": true,
+        "status": "unknown",
+        "equipmentSourceUrl": null,
+        "serialNumber": "268526",
+        "builtDate": "2014",
+        "since": "2025",
+        "until": "≤ 12.2025",
+        "remarks": "never entered service. 2025 ex Żory, 3823 / SR 5409G; 2023 ex Rybnik, 3823"
+      },
+      {
+        "licensePlate": "DB 11332",
+        "driveType": "diesel",
+        "productionYear": 1997,
+        "hasWiFi": null,
+        "hasUSB": null,
+        "hasAC": null,
+        "model": "Neoplan N4016TD (PL)",
+        "isArchived": true,
+        "status": "scrapped",
+        "equipmentSourceUrl": null,
+        "serialNumber": "1166",
+        "builtDate": "1997",
+        "since": "2011",
+        "scrapped": "2013",
+        "remarks": "2011 ex MPK; 2001 ex WHA 2152"
+      }
+    ],
+    "205": [
+      {
+        "licensePlate": "DB 5705M",
+        "driveType": "diesel",
+        "productionYear": 2014,
+        "hasWiFi": null,
+        "hasUSB": null,
+        "hasAC": null,
+        "model": "Solaris Urbino III 12",
+        "isArchived": false,
+        "status": "inOperation",
+        "equipmentSourceUrl": null,
+        "serialNumber": "13973",
+        "builtDate": "2014",
+        "since": "2026",
+        "remarks": "2026 ex Nowy Sącz, CGR 34286; 2026 ex Milan, 6633 / EW-053ZK; 12.10.2024 ex ATM Milano"
+      },
+      {
+        "licensePlate": "DB 52583",
+        "driveType": "diesel",
+        "productionYear": 1997,
+        "hasWiFi": null,
+        "hasUSB": null,
+        "hasAC": null,
+        "model": "Neoplan N4016TD (PL)",
+        "isArchived": true,
+        "status": "scrapped",
+        "equipmentSourceUrl": null,
+        "serialNumber": "1189",
+        "builtDate": "1997",
+        "since": "2011",
+        "scrapped": "2012",
+        "remarks": "2011 ex MPK; 2007 ex DB 11246"
+      }
+    ],
+    "206": [
+      {
+        "licensePlate": "DB 5706M",
+        "driveType": "diesel",
+        "productionYear": 2015,
+        "hasWiFi": null,
+        "hasUSB": null,
+        "hasAC": null,
+        "model": "Solaris Urbino III 12",
+        "isArchived": false,
+        "status": "inOperation",
+        "equipmentSourceUrl": null,
+        "serialNumber": "14985",
+        "builtDate": "2015",
+        "since": "2026",
+        "remarks": "2026 ex Nowy Sącz, LSR678 / KN 072LS; 01.2026 ex Feldkirch, 14279 / BD-14279"
+      },
+      {
+        "licensePlate": "DB 11245",
+        "driveType": "diesel",
+        "productionYear": 1997,
+        "hasWiFi": null,
+        "hasUSB": null,
+        "hasAC": null,
+        "model": "Neoplan N4016TD (PL)",
+        "isArchived": true,
+        "status": "transferredToAnotherCity",
+        "equipmentSourceUrl": null,
+        "serialNumber": "1180",
+        "builtDate": "1997",
+        "since": "2011",
+        "remarks": "2011 ex MPK; 2001 ex WHA 2154. 2013 to Gliwice"
+      }
+    ],
+    "unnumbered": [
+      {
+        "licensePlate": "HB 52-98",
+        "driveType": "diesel",
+        "productionYear": 1990,
+        "hasWiFi": null,
+        "hasUSB": null,
+        "hasAC": null,
+        "model": "Ikarus 280.17",
+        "isArchived": true,
+        "status": "transferredToAnotherCity",
+        "equipmentSourceUrl": null,
+        "builtDate": "1990",
+        "since": "2005",
+        "halted": "2017"
+      },
+      {
+        "licensePlate": "PZ 2U402",
+        "driveType": "elektryczny",
+        "productionYear": 2022,
+        "hasWiFi": null,
+        "hasUSB": null,
+        "hasAC": null,
+        "model": "Solaris Urbino IV 12 electric",
+        "isArchived": true,
+        "status": "transferredToAnotherCity",
+        "equipmentSourceUrl": null,
+        "serialNumber": "25074",
+        "builtDate": "2022",
+        "since": "04.07.2025",
+        "until": "07.08.2025",
+        "remarks": "11.05.2025 ex Kielce, 501; 08.02.2025 ex 1100; 03.01.2025 ex Rzeszów, 012; 08.07.2024 ex Olsztyn, 992; 17.06.2024 ex Słupsk, 9001; 06.06.2024 ex Inowrocław, 999; 26.05.2024 ex Piła; 16.05.2024 ex Pabianice, 916; 25.04.2024 ex Rokietnica, 8062; 11.04.2024 ex Koziegłowy, 3030; 28.03.2024 ex Kórnik; 25.03.2024 ex Tarnowo Podgórne, 8062; 13.03.2024 ex Chojnice; 27.02.2024 ex Bydgoszcz, 199; 17.02.2024 ex Brodnica; 08.02.2024 ex Lębork, 199; 29.01.2024 ex Wejherowo, 199; 19.01.2024 ex Żukowo, 7000; 10.01.2024 ex Gdańsk, 3068; 28.12.2023 ex Gdynia, 5000; 23.11.2023 ex Stargard, 707; 09.11.2023 ex Gorzów Wielkopolski, 707; 30.10.2023 ex Grodzisk Mazowiecki; ≈ 21.10.2023 ex Jasło; 09.2023 ex Rzeszów; 10.2023 ex Zamość; 09.09.2023 ex Biała Podlaska; 25.08.2023 ex Suwałki; 11.08.2023 ex Ełk; 2023 ex Augustów; 17.07.2023 ex Warsaw, 949; 06.2023 ex Nowy Sącz; 28.04.2023 ex Tarnów; 16.04.2023 ex Kraków, DE698; 26.03.2023 ex MT806; 02.03.2023 ex Bielsko-Biała, 517; 18.01.2023 ex Żukowo, 7000; 10.01.2023 ex Czerwonak. 03.2026 to Kędzierzyn-Koźle, 902"
+      }
+    ],
+    "1": [
+      {
+        "licensePlate": "DB 3773A",
+        "driveType": "diesel",
+        "productionYear": 1998,
+        "hasWiFi": null,
+        "hasUSB": null,
+        "hasAC": null,
+        "model": "Kapena City 7.5",
+        "isArchived": true,
+        "status": "scrapped",
+        "equipmentSourceUrl": null,
+        "chassis": "IVECO Daily",
+        "serialNumber": "197716",
+        "builtDate": "1998",
+        "since": "08.2012",
+        "scrapped": "2013",
+        "remarks": "08.2012 ex Świdnica, 01 / DSW 54TU; 2004 ex WYT 9756"
+      }
+    ],
+    "2": [
+      {
+        "licensePlate": "DB 4215A",
+        "driveType": "diesel",
+        "productionYear": 1998,
+        "hasWiFi": null,
+        "hasUSB": null,
+        "hasAC": null,
+        "model": "Kapena City 7.5",
+        "isArchived": true,
+        "status": "transferredToAnotherCity",
+        "equipmentSourceUrl": null,
+        "chassis": "IVECO Daily",
+        "serialNumber": "198114",
+        "builtDate": "1998",
+        "since": "08.2012",
+        "remarks": "08.2012 ex Świdnica, 03 / DSW 25TT; 2004 ex WYT 9758. 2013 to Gdynia, GA 7030T"
+      }
+    ],
+    "3": [
+      {
+        "licensePlate": "DB 4217A",
+        "driveType": "diesel",
+        "productionYear": 2012,
+        "hasWiFi": null,
+        "hasUSB": null,
+        "hasAC": null,
+        "model": "Autosan Sancity M09LE",
+        "isArchived": true,
+        "status": "renumberedOrTransferredWithinCity",
+        "equipmentSourceUrl": null,
+        "serialNumber": "100",
+        "builtDate": "2012",
+        "remarks": "≥ 12.2012 to ŚKA; ≥ 05.2013 to Żagań, 3; 2017 to Raszyn, 31171 / WPR 95821; ≥ 03.2019 to Łomianki, 70 / WZ 705AC"
+      }
+    ],
+    "4": [
+      {
+        "licensePlate": "DB 4218A",
+        "driveType": "diesel",
+        "productionYear": 2012,
+        "hasWiFi": null,
+        "hasUSB": null,
+        "hasAC": null,
+        "model": "Autosan Sancity M09LE",
+        "isArchived": true,
+        "status": "renumberedOrTransferredWithinCity",
+        "equipmentSourceUrl": null,
+        "serialNumber": "101",
+        "builtDate": "2012",
+        "since": "2012",
+        "until": "12.2012",
+        "remarks": "12.2012 to ŚKA; 05.2013 to Żagań, 4; 2017 to Raszyn, 31173 / WPR 95823; 03.2019 to Łomianki, 71 / WZ 706AC"
+      }
+    ],
+    "5": [
+      {
+        "licensePlate": "DB 15261",
+        "driveType": "diesel",
+        "productionYear": 2002,
+        "hasWiFi": null,
+        "hasUSB": null,
+        "hasAC": null,
+        "model": "Kapena Thesi City",
+        "isArchived": true,
+        "status": "transferredToAnotherCity",
+        "equipmentSourceUrl": null,
+        "serialNumber": "360959",
+        "builtDate": "2002",
+        "since": "2011",
+        "remarks": "2011 ex MPK. 2012 to Wieliczka, KWI 39046"
+      },
+      {
+        "licensePlate": "DB 4905A",
+        "driveType": "diesel",
+        "productionYear": 2012,
+        "hasWiFi": null,
+        "hasUSB": null,
+        "hasAC": null,
+        "model": "Autosan Sancity M09LE",
+        "isArchived": true,
+        "status": "renumberedOrTransferredWithinCity",
+        "equipmentSourceUrl": null,
+        "serialNumber": "104",
+        "builtDate": "2012",
+        "remarks": "12.2012 to ŚKA; 05.2013 to Żagań, 2; 2017 to Raszyn, 31172 / WPR 95822; 04.2019 to Grodzisk Mazowiecki, 90223 / WGM 63626; 2023 to 192"
+      }
+    ],
+    "6": [
+      {
+        "licensePlate": "DB 48587",
+        "driveType": "diesel",
+        "productionYear": 2002,
+        "hasWiFi": null,
+        "hasUSB": null,
+        "hasAC": null,
+        "model": "Kapena Thesi City",
+        "isArchived": true,
+        "status": "transferredToAnotherCity",
+        "equipmentSourceUrl": null,
+        "serialNumber": "370139",
+        "builtDate": "2002",
+        "since": "2011",
+        "remarks": "2011 ex MPK; 2007 ex DW 3310J; 2003 ex DB 16841. 2013 to Wieliczka, KWI 42959"
+      }
+    ],
+    "7": [
+      {
+        "licensePlate": "DB 48530",
+        "driveType": "diesel",
+        "productionYear": 2002,
+        "hasWiFi": null,
+        "hasUSB": null,
+        "hasAC": null,
+        "model": "Kapena Thesi City",
+        "isArchived": true,
+        "status": "transferredToAnotherCity",
+        "equipmentSourceUrl": null,
+        "serialNumber": "370422",
+        "builtDate": "2002",
+        "since": "2011",
+        "remarks": "2011 ex MPK; 2007 ex DW 3306J; 2003 ex DB 16842. 2013 to Limanowa, KLI 3504A"
+      }
+    ],
+    "8": [
+      {
+        "licensePlate": "DB 48582",
+        "driveType": "diesel",
+        "productionYear": 2002,
+        "hasWiFi": null,
+        "hasUSB": null,
+        "hasAC": null,
+        "model": "Kapena Thesi City",
+        "isArchived": true,
+        "status": "transferredToAnotherCity",
+        "equipmentSourceUrl": null,
+        "serialNumber": "364266",
+        "builtDate": "2002",
+        "since": "2011",
+        "remarks": "2011 ex MPK; 2007 ex DW 3305J; 2003 ex DB 18628. 2012 to Zabrze; 2013 to SL 77631"
+      }
+    ],
+    "81": [
+      {
+        "licensePlate": "DB 09831",
+        "driveType": "diesel",
+        "productionYear": 1990,
+        "hasWiFi": null,
+        "hasUSB": null,
+        "hasAC": null,
+        "model": "Ikarus 280.26",
+        "isArchived": true,
+        "status": "scrapped",
+        "equipmentSourceUrl": null,
+        "builtDate": "1990",
+        "scrapped": "2009"
+      }
+    ],
+    "101": [
+      {
+        "licensePlate": "DB 4917A",
+        "driveType": "diesel",
+        "productionYear": 2012,
+        "hasWiFi": null,
+        "hasUSB": null,
+        "hasAC": false,
+        "model": "Solaris Urbino III 18",
+        "isArchived": true,
+        "status": "renumberedOrTransferredWithinCity",
+        "equipmentSourceUrl": "https://dziennik.walbrzych.pl/goraco-i-duszno-w-autobusach-nie-ma-co-liczyc-ze-bedzie-lepiej/",
+        "serialNumber": "11326",
+        "builtDate": "2012",
+        "remarks": "12.2012 to ŚKA"
+      }
+    ],
+    "102": [
+      {
+        "licensePlate": "DB 4978A",
+        "driveType": "diesel",
+        "productionYear": 2012,
+        "hasWiFi": null,
+        "hasUSB": null,
+        "hasAC": false,
+        "model": "Solaris Urbino III 18",
+        "isArchived": true,
+        "status": "renumberedOrTransferredWithinCity",
+        "equipmentSourceUrl": "https://dziennik.walbrzych.pl/goraco-i-duszno-w-autobusach-nie-ma-co-liczyc-ze-bedzie-lepiej/",
+        "serialNumber": "11327",
+        "builtDate": "2012",
+        "remarks": "12.2012 to ŚKA"
+      }
+    ],
+    "103": [
+      {
+        "licensePlate": "DB 4979A",
+        "driveType": "diesel",
+        "productionYear": 2012,
+        "hasWiFi": null,
+        "hasUSB": null,
+        "hasAC": false,
+        "model": "Solaris Urbino III 18",
+        "isArchived": true,
+        "status": "renumberedOrTransferredWithinCity",
+        "equipmentSourceUrl": "https://dziennik.walbrzych.pl/goraco-i-duszno-w-autobusach-nie-ma-co-liczyc-ze-bedzie-lepiej/",
+        "serialNumber": "11328",
+        "builtDate": "2012",
+        "remarks": "12.2012 to ŚKA"
+      }
+    ],
+    "104": [
+      {
+        "licensePlate": "DB 4918A",
+        "driveType": "diesel",
+        "productionYear": 2012,
+        "hasWiFi": null,
+        "hasUSB": null,
+        "hasAC": false,
+        "model": "Solaris Urbino III 12",
+        "isArchived": true,
+        "status": "renumberedOrTransferredWithinCity",
+        "equipmentSourceUrl": "https://dziennik.walbrzych.pl/goraco-i-duszno-w-autobusach-nie-ma-co-liczyc-ze-bedzie-lepiej/",
+        "serialNumber": "11329",
+        "builtDate": "2012",
+        "remarks": "12.2012 to ŚKA"
+      }
+    ],
+    "105": [
+      {
+        "licensePlate": "DB 0751A",
+        "driveType": "diesel",
+        "productionYear": 2012,
+        "hasWiFi": null,
+        "hasUSB": null,
+        "hasAC": false,
+        "model": "Solaris Urbino III 12",
+        "isArchived": true,
+        "status": "renumberedOrTransferredWithinCity",
+        "equipmentSourceUrl": "https://dziennik.walbrzych.pl/goraco-i-duszno-w-autobusach-nie-ma-co-liczyc-ze-bedzie-lepiej/",
+        "serialNumber": "11330",
+        "builtDate": "2012",
+        "remarks": "12.2012 to ŚKA"
+      }
+    ],
+    "106": [
+      {
+        "licensePlate": "DB 0753A",
+        "driveType": "diesel",
+        "productionYear": 2012,
+        "hasWiFi": null,
+        "hasUSB": null,
+        "hasAC": false,
+        "model": "Solaris Urbino III 12",
+        "isArchived": true,
+        "status": "renumberedOrTransferredWithinCity",
+        "equipmentSourceUrl": "https://dziennik.walbrzych.pl/goraco-i-duszno-w-autobusach-nie-ma-co-liczyc-ze-bedzie-lepiej/",
+        "serialNumber": "11331",
+        "builtDate": "2012",
+        "remarks": "12.2012 to ŚKA"
+      }
+    ],
+    "107": [
+      {
+        "licensePlate": "DB 0752A",
+        "driveType": "diesel",
+        "productionYear": 2012,
+        "hasWiFi": null,
+        "hasUSB": null,
+        "hasAC": false,
+        "model": "Solaris Urbino III 12",
+        "isArchived": true,
+        "status": "renumberedOrTransferredWithinCity",
+        "equipmentSourceUrl": "https://dziennik.walbrzych.pl/goraco-i-duszno-w-autobusach-nie-ma-co-liczyc-ze-bedzie-lepiej/",
+        "serialNumber": "11332",
+        "builtDate": "2012",
+        "remarks": "12.2012 to ŚKA"
+      }
+    ],
+    "108": [
+      {
+        "licensePlate": "DB 5094A",
+        "driveType": "diesel",
+        "productionYear": 2012,
+        "hasWiFi": null,
+        "hasUSB": null,
+        "hasAC": false,
+        "model": "Solaris Urbino III 12",
+        "isArchived": true,
+        "status": "renumberedOrTransferredWithinCity",
+        "equipmentSourceUrl": "https://dziennik.walbrzych.pl/goraco-i-duszno-w-autobusach-nie-ma-co-liczyc-ze-bedzie-lepiej/",
+        "serialNumber": "11333",
+        "builtDate": "2012",
+        "remarks": "12.2012 to ŚKA"
+      }
+    ],
+    "109": [
+      {
+        "licensePlate": "DB 4976A",
+        "driveType": "diesel",
+        "productionYear": 2012,
+        "hasWiFi": null,
+        "hasUSB": null,
+        "hasAC": false,
+        "model": "Solaris Urbino III 12",
+        "isArchived": true,
+        "status": "renumberedOrTransferredWithinCity",
+        "equipmentSourceUrl": "https://dziennik.walbrzych.pl/goraco-i-duszno-w-autobusach-nie-ma-co-liczyc-ze-bedzie-lepiej/",
+        "serialNumber": "11334",
+        "builtDate": "2012",
+        "remarks": "12.2012 to ŚKA"
+      }
+    ],
+    "110": [
+      {
+        "licensePlate": "DB 4970A",
+        "driveType": "diesel",
+        "productionYear": 2012,
+        "hasWiFi": null,
+        "hasUSB": null,
+        "hasAC": false,
+        "model": "Solaris Urbino III 12",
+        "isArchived": true,
+        "status": "renumberedOrTransferredWithinCity",
+        "equipmentSourceUrl": "https://dziennik.walbrzych.pl/goraco-i-duszno-w-autobusach-nie-ma-co-liczyc-ze-bedzie-lepiej/",
+        "serialNumber": "11335",
+        "builtDate": "2012",
+        "remarks": "12.2012 to ŚKA"
+      }
+    ],
+    "111": [
+      {
+        "licensePlate": "DB 4969A",
+        "driveType": "diesel",
+        "productionYear": 2012,
+        "hasWiFi": null,
+        "hasUSB": null,
+        "hasAC": false,
+        "model": "Solaris Urbino III 12",
+        "isArchived": true,
+        "status": "renumberedOrTransferredWithinCity",
+        "equipmentSourceUrl": "https://dziennik.walbrzych.pl/goraco-i-duszno-w-autobusach-nie-ma-co-liczyc-ze-bedzie-lepiej/",
+        "serialNumber": "11336",
+        "builtDate": "2012",
+        "remarks": "12.2012 to ŚKA"
+      }
+    ],
+    "112": [
+      {
+        "licensePlate": "DB 4517A",
+        "driveType": "diesel",
+        "productionYear": 2012,
+        "hasWiFi": null,
+        "hasUSB": null,
+        "hasAC": false,
+        "model": "Solaris Urbino III 12",
+        "isArchived": true,
+        "status": "renumberedOrTransferredWithinCity",
+        "equipmentSourceUrl": "https://dziennik.walbrzych.pl/goraco-i-duszno-w-autobusach-nie-ma-co-liczyc-ze-bedzie-lepiej/",
+        "serialNumber": "11337",
+        "builtDate": "2012",
+        "remarks": "12.2012 to ŚKA"
+      }
+    ],
+    "113": [
+      {
+        "licensePlate": "DB 4916A",
+        "driveType": "diesel",
+        "productionYear": 2012,
+        "hasWiFi": null,
+        "hasUSB": null,
+        "hasAC": false,
+        "model": "Solaris Urbino III 12",
+        "isArchived": true,
+        "status": "renumberedOrTransferredWithinCity",
+        "equipmentSourceUrl": "https://dziennik.walbrzych.pl/goraco-i-duszno-w-autobusach-nie-ma-co-liczyc-ze-bedzie-lepiej/",
+        "serialNumber": "11338",
+        "builtDate": "2012",
+        "remarks": "12.2012 to ŚKA"
+      }
+    ],
+    "114": [
+      {
+        "licensePlate": "DB 5096A",
+        "driveType": "diesel",
+        "productionYear": 2012,
+        "hasWiFi": null,
+        "hasUSB": null,
+        "hasAC": false,
+        "model": "Solaris Urbino III 12",
+        "isArchived": true,
+        "status": "renumberedOrTransferredWithinCity",
+        "equipmentSourceUrl": "https://dziennik.walbrzych.pl/goraco-i-duszno-w-autobusach-nie-ma-co-liczyc-ze-bedzie-lepiej/",
+        "serialNumber": "11339",
+        "builtDate": "2012",
+        "remarks": "12.2012 to ŚKA"
+      }
+    ],
+    "115": [
+      {
+        "licensePlate": "DB 5095A",
+        "driveType": "diesel",
+        "productionYear": 2012,
+        "hasWiFi": null,
+        "hasUSB": null,
+        "hasAC": false,
+        "model": "Solaris Urbino III 12",
+        "isArchived": true,
+        "status": "renumberedOrTransferredWithinCity",
+        "equipmentSourceUrl": "https://dziennik.walbrzych.pl/goraco-i-duszno-w-autobusach-nie-ma-co-liczyc-ze-bedzie-lepiej/",
+        "serialNumber": "11340",
+        "builtDate": "2012",
+        "remarks": "12.2012 to ŚKA"
+      }
+    ],
+    "116": [
+      {
+        "licensePlate": "DB 0754A",
+        "driveType": "diesel",
+        "productionYear": 2012,
+        "hasWiFi": null,
+        "hasUSB": null,
+        "hasAC": false,
+        "model": "Solaris Urbino III 12",
+        "isArchived": true,
+        "status": "renumberedOrTransferredWithinCity",
+        "equipmentSourceUrl": "https://dziennik.walbrzych.pl/goraco-i-duszno-w-autobusach-nie-ma-co-liczyc-ze-bedzie-lepiej/",
+        "serialNumber": "11341",
+        "builtDate": "2012",
+        "remarks": "12.2012 to ŚKA"
+      }
+    ],
+    "117": [
+      {
+        "licensePlate": "DB 4972A",
+        "driveType": "diesel",
+        "productionYear": 2012,
+        "hasWiFi": null,
+        "hasUSB": null,
+        "hasAC": false,
+        "model": "Solaris Urbino III 12",
+        "isArchived": true,
+        "status": "renumberedOrTransferredWithinCity",
+        "equipmentSourceUrl": "https://dziennik.walbrzych.pl/goraco-i-duszno-w-autobusach-nie-ma-co-liczyc-ze-bedzie-lepiej/",
+        "serialNumber": "11342",
+        "builtDate": "2012",
+        "remarks": "12.2012 to ŚKA"
+      }
+    ],
+    "118": [
+      {
+        "licensePlate": "DB 4971A",
+        "driveType": "diesel",
+        "productionYear": 2012,
+        "hasWiFi": null,
+        "hasUSB": null,
+        "hasAC": false,
+        "model": "Solaris Urbino III 12",
+        "isArchived": true,
+        "status": "renumberedOrTransferredWithinCity",
+        "equipmentSourceUrl": "https://dziennik.walbrzych.pl/goraco-i-duszno-w-autobusach-nie-ma-co-liczyc-ze-bedzie-lepiej/",
+        "serialNumber": "11343",
+        "builtDate": "2012",
+        "remarks": "12.2012 to ŚKA"
+      }
+    ],
+    "119": [
+      {
+        "licensePlate": "DB 4915A",
+        "driveType": "diesel",
+        "productionYear": 2012,
+        "hasWiFi": null,
+        "hasUSB": null,
+        "hasAC": false,
+        "model": "Solaris Urbino III 12",
+        "isArchived": true,
+        "status": "renumberedOrTransferredWithinCity",
+        "equipmentSourceUrl": "https://dziennik.walbrzych.pl/goraco-i-duszno-w-autobusach-nie-ma-co-liczyc-ze-bedzie-lepiej/",
+        "serialNumber": "11344",
+        "builtDate": "2012",
+        "remarks": "12.2012 to ŚKA"
+      }
+    ],
+    "120": [
+      {
+        "licensePlate": "DB 4977A",
+        "driveType": "diesel",
+        "productionYear": 2012,
+        "hasWiFi": null,
+        "hasUSB": null,
+        "hasAC": false,
+        "model": "Solaris Urbino III 12",
+        "isArchived": true,
+        "status": "renumberedOrTransferredWithinCity",
+        "equipmentSourceUrl": "https://dziennik.walbrzych.pl/goraco-i-duszno-w-autobusach-nie-ma-co-liczyc-ze-bedzie-lepiej/",
+        "serialNumber": "11345",
+        "builtDate": "2012",
+        "remarks": "12.2012 to ŚKA"
+      }
+    ],
+    "207": [
+      {
+        "licensePlate": "DB 11244",
+        "driveType": "diesel",
+        "productionYear": 1997,
+        "hasWiFi": null,
+        "hasUSB": null,
+        "hasAC": null,
+        "model": "Neoplan N4016TD (PL)",
+        "isArchived": true,
+        "status": "transferredToAnotherCity",
+        "equipmentSourceUrl": null,
+        "serialNumber": "1183",
+        "builtDate": "1997",
+        "since": "2011",
+        "remarks": "2011 ex MPK; 2001 ex WHA 2155. 2012 to Gliwice"
+      }
+    ],
+    "208": [
+      {
+        "licensePlate": "DB 11247",
+        "driveType": "diesel",
+        "productionYear": 1997,
+        "hasWiFi": null,
+        "hasUSB": null,
+        "hasAC": null,
+        "model": "Neoplan N4016TD (PL)",
+        "isArchived": true,
+        "status": "transferredToAnotherCity",
+        "equipmentSourceUrl": null,
+        "serialNumber": "1178",
+        "builtDate": "1997",
+        "since": "2011",
+        "remarks": "2011 ex MPK; 2001 ex WHA 2156. 2013 to Gliwice"
+      }
+    ],
+    "209": [
+      {
+        "licensePlate": "DB 11240",
+        "driveType": "diesel",
+        "productionYear": 1997,
+        "hasWiFi": null,
+        "hasUSB": null,
+        "hasAC": null,
+        "model": "Neoplan N4016TD (PL)",
+        "isArchived": true,
+        "status": "transferredToAnotherCity",
+        "equipmentSourceUrl": null,
+        "serialNumber": "1181",
+        "builtDate": "1997",
+        "since": "2011",
+        "remarks": "2011 ex MPK; 2001 ex WHA 2157. 2013 to Gliwice"
+      }
+    ],
+    "211": [
+      {
+        "licensePlate": "DB 11238",
+        "driveType": "diesel",
+        "productionYear": 1997,
+        "hasWiFi": null,
+        "hasUSB": null,
+        "hasAC": null,
+        "model": "Neoplan N4016TD (PL)",
+        "isArchived": true,
+        "status": "transferredToAnotherCity",
+        "equipmentSourceUrl": null,
+        "serialNumber": "1184",
+        "builtDate": "1997",
+        "since": "2011",
+        "remarks": "2011 ex MPK; 2001 ex WHA 2159. 2013 to Gliwice"
+      }
+    ],
+    "213": [
+      {
+        "licensePlate": "DB 11237",
+        "driveType": "diesel",
+        "productionYear": 1997,
+        "hasWiFi": null,
+        "hasUSB": null,
+        "hasAC": null,
+        "model": "Neoplan N4016TD (PL)",
+        "isArchived": true,
+        "status": "transferredToAnotherCity",
+        "equipmentSourceUrl": null,
+        "serialNumber": "1186",
+        "builtDate": "1997",
+        "since": "2011",
+        "remarks": "2011 ex MPK; 2001 ex WHA 2161. 2013 to Gliwice"
+      }
+    ],
+    "214": [
+      {
+        "licensePlate": "DB 11236",
+        "driveType": "diesel",
+        "productionYear": 1997,
+        "hasWiFi": null,
+        "hasUSB": null,
+        "hasAC": null,
+        "model": "Neoplan N4016TD (PL)",
+        "isArchived": true,
+        "status": "transferredToAnotherCity",
+        "equipmentSourceUrl": null,
+        "serialNumber": "1188",
+        "builtDate": "1997",
+        "since": "2011",
+        "remarks": "2011 ex MPK; 2001 ex WHA 2162. 2013 to Gliwice"
+      }
+    ],
+    "215": [
+      {
+        "licensePlate": "DB 11242",
+        "driveType": "diesel",
+        "productionYear": 1997,
+        "hasWiFi": null,
+        "hasUSB": null,
+        "hasAC": null,
+        "model": "Neoplan N4016TD (PL)",
+        "isArchived": true,
+        "status": "transferredToAnotherCity",
+        "equipmentSourceUrl": null,
+        "serialNumber": "1172",
+        "builtDate": "1997",
+        "since": "2011",
+        "remarks": "2011 ex MPK; 2001 ex WHA 2163. 2013 to Gliwice"
+      }
+    ],
+    "216": [
+      {
+        "licensePlate": "DB 11241",
+        "driveType": "diesel",
+        "productionYear": 1997,
+        "hasWiFi": null,
+        "hasUSB": null,
+        "hasAC": null,
+        "model": "Neoplan N4016TD (PL)",
+        "isArchived": true,
+        "status": "transferredToAnotherCity",
+        "equipmentSourceUrl": null,
+        "serialNumber": "1160",
+        "builtDate": "1997",
+        "since": "2011",
+        "remarks": "2011 ex MPK; 2001 ex WHA 2164. 2013 to Gliwice"
+      }
+    ],
+    "217": [
+      {
+        "licensePlate": "DB 52542",
+        "driveType": "diesel",
+        "productionYear": 1997,
+        "hasWiFi": null,
+        "hasUSB": null,
+        "hasAC": null,
+        "model": "Neoplan N4016TD (PL)",
+        "isArchived": true,
+        "status": "scrapped",
+        "equipmentSourceUrl": null,
+        "serialNumber": "1171",
+        "builtDate": "1997",
+        "since": "2011",
+        "scrapped": "2012",
+        "remarks": "2011 ex MPK; 2009 ex DB 11243; 2001 ex WHA 2165"
+      }
+    ],
+    "218": [
+      {
+        "licensePlate": "DB 52540",
+        "driveType": "diesel",
+        "productionYear": 1997,
+        "hasWiFi": null,
+        "hasUSB": null,
+        "hasAC": null,
+        "model": "Neoplan N4016TD (PL)",
+        "isArchived": true,
+        "status": "scrapped",
+        "equipmentSourceUrl": null,
+        "serialNumber": "1190",
+        "builtDate": "1997",
+        "since": "2011",
+        "scrapped": "2013",
+        "remarks": "2011 ex MPK; 2009 ex DB 07231; 2001 ex WHA 2166"
+      }
+    ],
+    "219": [
+      {
+        "licensePlate": "DB 52392",
+        "driveType": "diesel",
+        "productionYear": 1997,
+        "hasWiFi": null,
+        "hasUSB": null,
+        "hasAC": null,
+        "model": "Neoplan N4016TD (PL)",
+        "isArchived": true,
+        "status": "scrapped",
+        "equipmentSourceUrl": null,
+        "serialNumber": "1220",
+        "builtDate": "1997",
+        "since": "2011",
+        "scrapped": "2013",
+        "remarks": "2011 ex MPK; 2009 ex DB 07525; 2001 ex WHA 2167"
+      }
+    ],
+    "220": [
+      {
+        "licensePlate": "DB 07313",
+        "driveType": "diesel",
+        "productionYear": 1997,
+        "hasWiFi": null,
+        "hasUSB": null,
+        "hasAC": null,
+        "model": "Neoplan N4016TD (PL)",
+        "isArchived": true,
+        "status": "transferredToAnotherCity",
+        "equipmentSourceUrl": null,
+        "serialNumber": "1195",
+        "builtDate": "1997",
+        "since": "2011",
+        "remarks": "2011 ex MPK; 2001 ex WHA 2168. 2013 to Gliwice"
+      }
+    ],
+    "221": [
+      {
+        "licensePlate": "DB 10221",
+        "driveType": "diesel",
+        "productionYear": 1997,
+        "hasWiFi": null,
+        "hasUSB": null,
+        "hasAC": null,
+        "model": "Neoplan N4016TD (PL)",
+        "isArchived": true,
+        "status": "plateChanged",
+        "equipmentSourceUrl": null,
+        "builtDate": "1997",
+        "since": "2011",
+        "remarks": "2011 ex MPK; 2001 ex WHA 2169. 2012 to DB 52394"
+      }
+    ],
+    "223": [
+      {
+        "licensePlate": "DB 07569",
+        "driveType": "diesel",
+        "productionYear": 1997,
+        "hasWiFi": null,
+        "hasUSB": null,
+        "hasAC": null,
+        "model": "Neoplan N4016TD (PL)",
+        "isArchived": true,
+        "status": "transferredToAnotherCity",
+        "equipmentSourceUrl": null,
+        "serialNumber": "1194",
+        "builtDate": "1997",
+        "since": "2011",
+        "remarks": "2011 ex MPK; 2001 ex WHA 2171. 2013 to Gliwice"
+      }
+    ],
+    "224": [
+      {
+        "licensePlate": "DB 07242",
+        "driveType": "diesel",
+        "productionYear": 1997,
+        "hasWiFi": null,
+        "hasUSB": null,
+        "hasAC": null,
+        "model": "Neoplan N4016TD (PL)",
+        "isArchived": true,
+        "status": "transferredToAnotherCity",
+        "equipmentSourceUrl": null,
+        "serialNumber": "1191",
+        "builtDate": "1997",
+        "since": "2011",
+        "remarks": "2011 ex MPK; 2001 ex WHA 2172. 2013 to Gliwice"
+      }
+    ],
+    "225": [
+      {
+        "licensePlate": "DB 06823",
+        "driveType": "diesel",
+        "productionYear": 1997,
+        "hasWiFi": null,
+        "hasUSB": null,
+        "hasAC": null,
+        "model": "Neoplan N4016TD (PL)",
+        "isArchived": true,
+        "status": "transferredToAnotherCity",
+        "equipmentSourceUrl": null,
+        "serialNumber": "1197",
+        "builtDate": "1997",
+        "since": "2011",
+        "remarks": "2011 ex MPK; 2001 ex WHA 2173. 2013 to Gliwice"
+      }
+    ],
+    "226": [
+      {
+        "licensePlate": "DBA N213",
+        "driveType": "diesel",
+        "productionYear": 1997,
+        "hasWiFi": null,
+        "hasUSB": null,
+        "hasAC": null,
+        "model": "Neoplan N4016TD (PL)",
+        "isArchived": true,
+        "status": "transferredToAnotherCity",
+        "equipmentSourceUrl": null,
+        "serialNumber": "1198",
+        "builtDate": "1997",
+        "since": "2011",
+        "remarks": "2011 ex MPK; 2004 ex DB 07247; 2001 ex WHA 2174. 2013 to Gliwice"
+      }
+    ],
+    "228": [
+      {
+        "licensePlate": "DB 11228",
+        "driveType": "diesel",
+        "productionYear": 1999,
+        "hasWiFi": null,
+        "hasUSB": null,
+        "hasAC": null,
+        "model": "Neoplan N4016TD (PL)",
+        "isArchived": true,
+        "status": "transferredToAnotherCity",
+        "equipmentSourceUrl": null,
+        "serialNumber": "1143",
+        "builtDate": "1999",
+        "since": "2011",
+        "remarks": "2011 ex MPK; 2001 ex WWD 5563. 2013 to Gliwice"
+      }
+    ],
+    "229": [
+      {
+        "licensePlate": "DB 11229",
+        "driveType": "diesel",
+        "productionYear": 1999,
+        "hasWiFi": null,
+        "hasUSB": null,
+        "hasAC": null,
+        "model": "Neoplan N4016TD (PL)",
+        "isArchived": true,
+        "status": "transferredToAnotherCity",
+        "equipmentSourceUrl": null,
+        "serialNumber": "1141",
+        "builtDate": "1999",
+        "since": "2011",
+        "remarks": "2011 ex MPK; 2001 ex WWD 5564. 2013 to Gliwice"
+      }
+    ],
+    "231": [
+      {
+        "licensePlate": "DB 68618",
+        "driveType": "CNG",
+        "productionYear": 2001,
+        "hasWiFi": null,
+        "hasUSB": null,
+        "hasAC": null,
+        "model": "Jelcz 120M CNG",
+        "isArchived": true,
+        "status": "renumberedOrTransferredWithinCity",
+        "equipmentSourceUrl": null,
+        "serialNumber": "1252",
+        "builtDate": "2001",
+        "since": "2011",
+        "remarks": "2011 ex MPK; 2008 ex DW 5984K; 2004 ex Grodzisk Mazowiecki, A566 / WI 24253; 2001 ex 10021. 2012 to ŚKA"
+      }
+    ],
+    "232": [
+      {
+        "licensePlate": "DB 64403",
+        "driveType": "CNG",
+        "productionYear": 2001,
+        "hasWiFi": null,
+        "hasUSB": null,
+        "hasAC": null,
+        "model": "Jelcz 120M CNG",
+        "isArchived": true,
+        "status": "renumberedOrTransferredWithinCity",
+        "equipmentSourceUrl": null,
+        "serialNumber": "1233",
+        "builtDate": "2001",
+        "since": "2011",
+        "remarks": "2011 ex MPK; 2008 ex DW 6948K; 2004 ex Grodzisk Mazowiecki, A551 / WI 23587; 2001 ex 10006. 2012 to ŚKA; 2013 to Gliwice"
+      }
+    ],
+    "233": [
+      {
+        "licensePlate": "DB 65639",
+        "driveType": "CNG",
+        "productionYear": 2001,
+        "hasWiFi": null,
+        "hasUSB": null,
+        "hasAC": null,
+        "model": "Jelcz 120M CNG",
+        "isArchived": true,
+        "status": "renumberedOrTransferredWithinCity",
+        "equipmentSourceUrl": null,
+        "serialNumber": "1253",
+        "builtDate": "2001",
+        "since": "2011",
+        "remarks": "2011 ex MPK; 2008 ex DW 5986K; 2004 ex Grodzisk Mazowiecki, A561 / WI 23896; 2001 ex 10016. 2012 to ŚKA"
+      }
+    ],
+    "234": [
+      {
+        "licensePlate": "DB 64408",
+        "driveType": "CNG",
+        "productionYear": 2001,
+        "hasWiFi": null,
+        "hasUSB": null,
+        "hasAC": null,
+        "model": "Jelcz 120M CNG",
+        "isArchived": true,
+        "status": "scrapped",
+        "equipmentSourceUrl": null,
+        "serialNumber": "1242",
+        "builtDate": "2001",
+        "since": "2011",
+        "scrapped": "2012",
+        "remarks": "2011 ex MPK; 2008 ex DW 5987K; 2004 ex Grodzisk Mazowiecki, A552 / WI 23897; 2001 ex 10007"
+      }
+    ],
+    "235": [
+      {
+        "licensePlate": "DB 65688",
+        "driveType": "CNG",
+        "productionYear": 2001,
+        "hasWiFi": null,
+        "hasUSB": null,
+        "hasAC": null,
+        "model": "Jelcz 120M CNG",
+        "isArchived": true,
+        "status": "transferredToAnotherCity",
+        "equipmentSourceUrl": null,
+        "serialNumber": "1232",
+        "builtDate": "2001",
+        "since": "2011",
+        "until": "2013",
+        "remarks": "2011 ex MPK; 2008 ex DW 5988K; 2004 ex Grodzisk Mazowiecki, A547 / WI 23583; 2001 ex 10002"
+      }
+    ],
+    "236": [
+      {
+        "licensePlate": "DB 67655",
+        "driveType": "CNG",
+        "productionYear": 2001,
+        "hasWiFi": null,
+        "hasUSB": null,
+        "hasAC": null,
+        "model": "Jelcz 120M CNG",
+        "isArchived": true,
+        "status": "scrapped",
+        "equipmentSourceUrl": null,
+        "serialNumber": "1244",
+        "builtDate": "2001",
+        "since": "2011",
+        "scrapped": "2012",
+        "remarks": "2011 ex MPK; 2008 ex DW 6947K; 2004 ex Grodzisk Mazowiecki, A569 / WI 24303; 2001 ex 10024"
+      }
+    ],
+    "237": [
+      {
+        "licensePlate": "DB 65684",
+        "driveType": "CNG",
+        "productionYear": 2001,
+        "hasWiFi": null,
+        "hasUSB": null,
+        "hasAC": null,
+        "model": "Jelcz 120M CNG",
+        "isArchived": true,
+        "status": "scrapped",
+        "equipmentSourceUrl": null,
+        "serialNumber": "1254",
+        "builtDate": "2001",
+        "since": "2011",
+        "scrapped": "2011",
+        "remarks": "2011 ex MPK; 2008 ex DW 6946K; 2004 ex Grodzisk Mazowiecki, A557 / WI 44983; 2002 ex WI 23893; 2001 ex 10012"
+      }
+    ],
+    "240": [
+      {
+        "licensePlate": "DB 64409",
+        "driveType": "CNG",
+        "productionYear": 2001,
+        "hasWiFi": null,
+        "hasUSB": null,
+        "hasAC": null,
+        "model": "Jelcz 120M CNG",
+        "isArchived": true,
+        "status": "transferredToAnotherCity",
+        "equipmentSourceUrl": null,
+        "serialNumber": "1247",
+        "builtDate": "2001",
+        "since": "2011",
+        "until": "2013",
+        "scrapped": "2016",
+        "remarks": "2011 ex MPK; 2008 ex DW 6590K; 2004 ex Grodzisk Mazowiecki, A559 / WI 23637; 2001 ex 10014"
+      }
+    ],
+    "242": [
+      {
+        "licensePlate": "DB 73056",
+        "driveType": "CNG",
+        "productionYear": 2001,
+        "hasWiFi": null,
+        "hasUSB": null,
+        "hasAC": null,
+        "model": "Jelcz 120M CNG",
+        "isArchived": true,
+        "status": "scrapped",
+        "equipmentSourceUrl": null,
+        "serialNumber": "1250",
+        "builtDate": "2001",
+        "since": "2011",
+        "scrapped": "2011",
+        "remarks": "2011 ex MPK; 2009 ex DW 6187K; 2004 ex Grodzisk Mazowiecki, A568 / WI 24302; 2001 ex 10023"
+      }
+    ],
+    "243": [
+      {
+        "licensePlate": "DB 67653",
+        "driveType": "CNG",
+        "productionYear": 2001,
+        "hasWiFi": null,
+        "hasUSB": null,
+        "hasAC": null,
+        "model": "Jelcz 120M CNG",
+        "isArchived": true,
+        "status": "scrapped",
+        "equipmentSourceUrl": null,
+        "serialNumber": "1256",
+        "builtDate": "2001",
+        "since": "2011",
+        "scrapped": "2011",
+        "remarks": "2011 ex MPK; 2008 ex DW 6188K; 2004 ex Grodzisk Mazowiecki, A562 / WI 24256; 2001 ex 10017"
+      }
+    ],
+    "245": [
+      {
+        "licensePlate": "DB 65638",
+        "driveType": "CNG",
+        "productionYear": 2001,
+        "hasWiFi": null,
+        "hasUSB": null,
+        "hasAC": null,
+        "model": "Jelcz 120M CNG",
+        "isArchived": true,
+        "status": "transferredToAnotherCity",
+        "equipmentSourceUrl": null,
+        "serialNumber": "1241",
+        "builtDate": "2001",
+        "since": "2011",
+        "until": "2012",
+        "scrapped": "2016",
+        "remarks": "2011 ex MPK; 2008 ex DW 6190K; 2004 ex Grodzisk Mazowiecki, A565 / WI 24251; 2001 ex 10020"
+      }
+    ],
+    "246": [
+      {
+        "licensePlate": "DB 68617",
+        "driveType": "CNG",
+        "productionYear": 2001,
+        "hasWiFi": null,
+        "hasUSB": null,
+        "hasAC": null,
+        "model": "Jelcz 120M CNG",
+        "isArchived": true,
+        "status": "scrapped",
+        "equipmentSourceUrl": null,
+        "serialNumber": "1248",
+        "builtDate": "2001",
+        "since": "2011",
+        "scrapped": "2011",
+        "remarks": "2011 ex MPK; 2008 ex DW 8891K; 2004 ex Grodzisk Mazowiecki, A567 / WI 24301; 2001 ex 10022"
+      }
+    ],
+    "247": [
+      {
+        "licensePlate": "DB 64407",
+        "driveType": "CNG",
+        "productionYear": 2001,
+        "hasWiFi": null,
+        "hasUSB": null,
+        "hasAC": null,
+        "model": "Jelcz 120M CNG",
+        "isArchived": true,
+        "status": "transferredToAnotherCity",
+        "equipmentSourceUrl": null,
+        "serialNumber": "1239",
+        "builtDate": "2001",
+        "since": "2011",
+        "until": "2012",
+        "scrapped": "2016",
+        "remarks": "2011 ex MPK; 2008 ex DW 6192K; 2004 ex Grodzisk Mazowiecki, A564 / WI 24252; 2001 ex 10019"
+      }
+    ],
+    "248": [
+      {
+        "licensePlate": "DB 65328",
+        "driveType": "CNG",
+        "productionYear": 2001,
+        "hasWiFi": null,
+        "hasUSB": null,
+        "hasAC": null,
+        "model": "Jelcz 120M CNG",
+        "isArchived": true,
+        "status": "transferredToAnotherCity",
+        "equipmentSourceUrl": null,
+        "serialNumber": "1230",
+        "builtDate": "2001",
+        "since": "2011",
+        "until": "2012",
+        "scrapped": "2016",
+        "remarks": "2011 ex MPK; 2008 ex DW 8194K; 2004 ex Grodzisk Mazowiecki, A550 / WI 23586; 2001 ex 10005"
+      }
+    ],
+    "249": [
+      {
+        "licensePlate": "DB 72673",
+        "driveType": "CNG",
+        "productionYear": 2001,
+        "hasWiFi": null,
+        "hasUSB": null,
+        "hasAC": null,
+        "model": "Jelcz 120M CNG",
+        "isArchived": true,
+        "status": "transferredToAnotherCity",
+        "equipmentSourceUrl": null,
+        "serialNumber": "1240",
+        "builtDate": "2001",
+        "since": "2011",
+        "until": "2012",
+        "scrapped": "2016",
+        "remarks": "2011 ex MPK; 2009 ex DW 8197K; 2004 ex Grodzisk Mazowiecki, A555 / WI 23639; 2001 ex 10010"
+      }
+    ],
+    "251": [
+      {
+        "licensePlate": "DB 65682",
+        "driveType": "CNG",
+        "productionYear": 2001,
+        "hasWiFi": null,
+        "hasUSB": null,
+        "hasAC": null,
+        "model": "Jelcz 120M CNG",
+        "isArchived": true,
+        "status": "transferredToAnotherCity",
+        "equipmentSourceUrl": null,
+        "serialNumber": "1229",
+        "builtDate": "2001",
+        "since": "2011",
+        "until": "2012",
+        "scrapped": "2016",
+        "remarks": "2011 ex MPK; 2008 ex DW 8190K; 2004 ex Grodzisk Mazowiecki, A548 / WI 23584; 2001 ex 10003"
+      }
+    ],
+    "252": [
+      {
+        "licensePlate": "DB 65687",
+        "driveType": "CNG",
+        "productionYear": 2001,
+        "hasWiFi": null,
+        "hasUSB": null,
+        "hasAC": null,
+        "model": "Jelcz 120M CNG",
+        "isArchived": true,
+        "status": "transferredToAnotherCity",
+        "equipmentSourceUrl": null,
+        "serialNumber": "1243",
+        "builtDate": "2001",
+        "since": "2011",
+        "remarks": "2011 ex MPK; 2008 ex DW 8191K; 2004 ex Grodzisk Mazowiecki, A553 / WI 23895; 2001 ex 10008. 2013 to Gliwice"
+      }
+    ],
+    "253": [
+      {
+        "licensePlate": "DB 74351",
+        "driveType": "CNG",
+        "productionYear": 2001,
+        "hasWiFi": null,
+        "hasUSB": null,
+        "hasAC": null,
+        "model": "Jelcz 120M CNG",
+        "isArchived": true,
+        "status": "transferredToAnotherCity",
+        "equipmentSourceUrl": null,
+        "serialNumber": "1249",
+        "builtDate": "2001",
+        "since": "2011",
+        "remarks": "2011 ex MPK; 2009 ex DW 8192K; 2004 ex Grodzisk Mazowiecki, A554 / WI 23695; 2001 ex 10009. 2013 to Gliwice"
+      }
+    ],
+    "255": [
+      {
+        "licensePlate": "DB 69130",
+        "driveType": "CNG",
+        "productionYear": 2001,
+        "hasWiFi": null,
+        "hasUSB": null,
+        "hasAC": null,
+        "model": "Jelcz 120M CNG",
+        "isArchived": true,
+        "status": "transferredToAnotherCity",
+        "equipmentSourceUrl": null,
+        "serialNumber": "1231",
+        "builtDate": "2001",
+        "since": "2011",
+        "remarks": "2011 ex MPK; 2008 ex DW 8195K; 2004 ex Grodzisk Mazowiecki, A549 / WI 23585; 2001 ex 10004. 2013 to Gliwice"
+      }
+    ],
+    "256": [
+      {
+        "licensePlate": "RLA 00461",
+        "driveType": "diesel",
+        "productionYear": 2005,
+        "hasWiFi": null,
+        "hasUSB": null,
+        "hasAC": null,
+        "model": "Karosa B961E.1970",
+        "isArchived": true,
+        "status": "scrapped",
+        "equipmentSourceUrl": null,
+        "serialNumber": "467",
+        "builtDate": "2005",
+        "since": "2012",
+        "scrapped": "2012",
+        "remarks": "2012 ex MPK; 2011 ex DB 85709; 2010 ex PO 8786T"
+      }
+    ],
+    "257": [
+      {
+        "licensePlate": "RLA 00460",
+        "driveType": "diesel",
+        "productionYear": 2005,
+        "hasWiFi": null,
+        "hasUSB": null,
+        "hasAC": null,
+        "model": "Karosa B961E.1970",
+        "isArchived": true,
+        "status": "scrapped",
+        "equipmentSourceUrl": null,
+        "serialNumber": "468",
+        "builtDate": "2005",
+        "since": "2012",
+        "scrapped": "2012",
+        "remarks": "2012 ex MPK; 2011 ex DB 85776; 2010 ex PO 8773T"
+      }
+    ],
+    "258": [
+      {
+        "licensePlate": "DB 85799",
+        "driveType": "diesel",
+        "productionYear": 2005,
+        "hasWiFi": null,
+        "hasUSB": null,
+        "hasAC": null,
+        "model": "Karosa B961E.1970",
+        "isArchived": true,
+        "status": "renumberedOrTransferredWithinCity",
+        "equipmentSourceUrl": null,
+        "serialNumber": "469",
+        "builtDate": "2005",
+        "since": "2011",
+        "remarks": "2011 ex MPK; 2010 ex PO 8774T. 2012 to ŚKA"
+      }
+    ],
+    "259": [
+      {
+        "licensePlate": "DB 96376",
+        "driveType": "diesel",
+        "productionYear": 2006,
+        "hasWiFi": null,
+        "hasUSB": null,
+        "hasAC": null,
+        "model": "Karosa B961E.1970",
+        "isArchived": true,
+        "status": "renumberedOrTransferredWithinCity",
+        "equipmentSourceUrl": null,
+        "serialNumber": "494",
+        "builtDate": "2006",
+        "since": "2011",
+        "remarks": "2011 ex MPK; 2011 ex PZ 4416A. 2012 to ŚKA"
+      }
+    ],
+    "260": [
+      {
+        "licensePlate": "DB 96545",
+        "driveType": "diesel",
+        "productionYear": 2006,
+        "hasWiFi": null,
+        "hasUSB": null,
+        "hasAC": null,
+        "model": "Karosa B961E.1970",
+        "isArchived": true,
+        "status": "renumberedOrTransferredWithinCity",
+        "equipmentSourceUrl": null,
+        "serialNumber": "495",
+        "builtDate": "2006",
+        "since": "2011",
+        "remarks": "2011 ex MPK; 2011 ex PZ 4509A. 2012 to ŚKA"
+      }
+    ],
+    "261": [
+      {
+        "licensePlate": "DB 96378",
+        "driveType": "diesel",
+        "productionYear": 2006,
+        "hasWiFi": null,
+        "hasUSB": null,
+        "hasAC": null,
+        "model": "Karosa B961E.1970",
+        "isArchived": true,
+        "status": "renumberedOrTransferredWithinCity",
+        "equipmentSourceUrl": null,
+        "serialNumber": "496",
+        "builtDate": "2006",
+        "since": "2011",
+        "remarks": "2011 ex MPK; 2011 ex PZ 4417A. 2012 to ŚKA"
+      }
+    ],
+    "262": [
+      {
+        "licensePlate": "DB 96624",
+        "driveType": "diesel",
+        "productionYear": 2006,
+        "hasWiFi": null,
+        "hasUSB": null,
+        "hasAC": null,
+        "model": "Karosa B961E.1970",
+        "isArchived": true,
+        "status": "renumberedOrTransferredWithinCity",
+        "equipmentSourceUrl": null,
+        "serialNumber": "497",
+        "builtDate": "2006",
+        "since": "2011",
+        "remarks": "2011 ex MPK; 2011 ex PZ 4415A. 2012 to ŚKA"
+      }
+    ],
+    "263": [
+      {
+        "licensePlate": "DB 47369",
+        "driveType": "CNG",
+        "productionYear": 2006,
+        "hasWiFi": null,
+        "hasUSB": null,
+        "hasAC": null,
+        "model": "Irisbus Citelis 12M CNG",
+        "isArchived": true,
+        "status": "transferredToAnotherCity",
+        "equipmentSourceUrl": null,
+        "serialNumber": "301370",
+        "builtDate": "2006",
+        "since": "2011",
+        "remarks": "2011 ex MPK. 2013 to Słupsk, 3050 / GS 69553"
+      }
+    ],
+    "264": [
+      {
+        "licensePlate": "DB 47726",
+        "driveType": "CNG",
+        "productionYear": 2006,
+        "hasWiFi": null,
+        "hasUSB": null,
+        "hasAC": null,
+        "model": "Irisbus Citelis 12M CNG",
+        "isArchived": true,
+        "status": "transferredToAnotherCity",
+        "equipmentSourceUrl": null,
+        "serialNumber": "301374",
+        "builtDate": "2006",
+        "since": "2011",
+        "remarks": "2011 ex MPK. 2014 to Słupsk, 3052 / GS 72138"
+      }
+    ],
+    "265": [
+      {
+        "licensePlate": "DB 49930",
+        "driveType": "CNG",
+        "productionYear": 2007,
+        "hasWiFi": null,
+        "hasUSB": null,
+        "hasAC": null,
+        "model": "Irisbus Citelis 12M CNG",
+        "isArchived": true,
+        "status": "transferredToAnotherCity",
+        "equipmentSourceUrl": null,
+        "serialNumber": "1586",
+        "builtDate": "2007",
+        "since": "2011",
+        "remarks": "2011 ex MPK. 2013 to Mysłowice, 462 / SM 65491; 2014 to 11"
+      }
+    ],
+    "266": [
+      {
+        "licensePlate": "DB 50966",
+        "driveType": "CNG",
+        "productionYear": 2007,
+        "hasWiFi": null,
+        "hasUSB": null,
+        "hasAC": null,
+        "model": "Irisbus Citelis 12M CNG",
+        "isArchived": true,
+        "status": "transferredToAnotherCity",
+        "equipmentSourceUrl": null,
+        "serialNumber": "1591",
+        "builtDate": "2007",
+        "since": "2011",
+        "remarks": "2011 ex MPK. 2013 to Mysłowice, 463 / SM 65492; 2014 to 13"
+      }
+    ],
+    "267": [
+      {
+        "licensePlate": "DB 54470",
+        "driveType": "CNG",
+        "productionYear": 2007,
+        "hasWiFi": null,
+        "hasUSB": null,
+        "hasAC": null,
+        "model": "Irisbus Citelis 12M CNG",
+        "isArchived": true,
+        "status": "transferredToAnotherCity",
+        "equipmentSourceUrl": null,
+        "serialNumber": "301833",
+        "builtDate": "2007",
+        "since": "2011",
+        "remarks": "2011 ex MPK. 2013 to Słupsk, 3051 / GS 69554"
+      }
+    ],
+    "268": [
+      {
+        "licensePlate": "DB 54471",
+        "driveType": "CNG",
+        "productionYear": 2007,
+        "hasWiFi": null,
+        "hasUSB": null,
+        "hasAC": null,
+        "model": "Irisbus Citelis 12M CNG",
+        "isArchived": true,
+        "status": "renumberedOrTransferredWithinCity",
+        "equipmentSourceUrl": null,
+        "serialNumber": "301836",
+        "builtDate": "2007",
+        "since": "2011",
+        "remarks": "2011 ex MPK. 2012 to ŚKA; 2013 to Mysłowice, 460 / SM 65041; 2014 to 15"
+      }
+    ],
+    "269": [
+      {
+        "licensePlate": "DB 54472",
+        "driveType": "CNG",
+        "productionYear": 2007,
+        "hasWiFi": null,
+        "hasUSB": null,
+        "hasAC": null,
+        "model": "Irisbus Citelis 12M CNG",
+        "isArchived": true,
+        "status": "renumberedOrTransferredWithinCity",
+        "equipmentSourceUrl": null,
+        "serialNumber": "301850",
+        "builtDate": "2007",
+        "since": "2011",
+        "remarks": "2011 ex MPK. 2012 to ŚKA; 2013 to Mysłowice, 459 / SM 64807; 2015 to 12; 2018 to 459"
+      }
+    ],
+    "270": [
+      {
+        "licensePlate": "DB 54473",
+        "driveType": "CNG",
+        "productionYear": 2007,
+        "hasWiFi": null,
+        "hasUSB": null,
+        "hasAC": null,
+        "model": "Irisbus Citelis 12M CNG",
+        "isArchived": true,
+        "status": "renumberedOrTransferredWithinCity",
+        "equipmentSourceUrl": null,
+        "serialNumber": "301853",
+        "builtDate": "2007",
+        "since": "2011",
+        "remarks": "2011 ex MPK. 2012 to ŚKA; 2013 to Mysłowice, 461 / SM 65219; 2014 to 14"
+      }
+    ],
+    "271": [
+      {
+        "licensePlate": "DB 70156",
+        "driveType": "diesel",
+        "productionYear": 2008,
+        "hasWiFi": null,
+        "hasUSB": null,
+        "hasAC": null,
+        "model": "Irisbus Citelis 12M",
+        "isArchived": true,
+        "status": "renumberedOrTransferredWithinCity",
+        "equipmentSourceUrl": null,
+        "serialNumber": "307",
+        "builtDate": "2008",
+        "since": "2011",
+        "remarks": "2011 ex MPK. 2013 to ŚKA; 2014 to Żory, 51 / SK 037EP; ≥ 2014 to 50"
+      }
+    ],
+    "272": [
+      {
+        "licensePlate": "DB 70157",
+        "driveType": "diesel",
+        "productionYear": 2008,
+        "hasWiFi": null,
+        "hasUSB": null,
+        "hasAC": null,
+        "model": "Irisbus Citelis 12M",
+        "isArchived": true,
+        "status": "transferredToAnotherCity",
+        "equipmentSourceUrl": null,
+        "serialNumber": "308",
+        "builtDate": "2008",
+        "since": "2011",
+        "remarks": "2011 ex MPK. 2016 to Zielonka, WWL 1193E"
+      }
+    ],
+    "273": [
+      {
+        "licensePlate": "DB 70158",
+        "driveType": "diesel",
+        "productionYear": 2008,
+        "hasWiFi": null,
+        "hasUSB": null,
+        "hasAC": null,
+        "model": "Irisbus Citelis 12M",
+        "isArchived": true,
+        "status": "transferredToAnotherCity",
+        "equipmentSourceUrl": null,
+        "serialNumber": "305",
+        "builtDate": "2008",
+        "since": "2011",
+        "remarks": "2011 ex MPK. 2016 to Zielonka, 40181 / WWL 1192E"
+      }
+    ],
+    "274": [
+      {
+        "licensePlate": "DB 70159",
+        "driveType": "diesel",
+        "productionYear": 2008,
+        "hasWiFi": null,
+        "hasUSB": null,
+        "hasAC": null,
+        "model": "Irisbus Citelis 12M",
+        "isArchived": true,
+        "status": "transferredToAnotherCity",
+        "equipmentSourceUrl": null,
+        "serialNumber": "304",
+        "builtDate": "2008",
+        "since": "2011",
+        "remarks": "2011 ex MPK. 2016 to Zielonka, 40183 / WWL 1194E"
+      }
+    ],
+    "275": [
+      {
+        "licensePlate": "DB 70160",
+        "driveType": "diesel",
+        "productionYear": 2008,
+        "hasWiFi": null,
+        "hasUSB": null,
+        "hasAC": null,
+        "model": "Irisbus Citelis 12M",
+        "isArchived": true,
+        "status": "transferredToAnotherCity",
+        "equipmentSourceUrl": null,
+        "serialNumber": "303",
+        "builtDate": "2008",
+        "since": "2011",
+        "remarks": "2011 ex MPK. 2017 to Zielonka, 132 / WWL 4815E"
+      }
+    ],
+    "276": [
+      {
+        "licensePlate": "DB 70161",
+        "driveType": "diesel",
+        "productionYear": 2008,
+        "hasWiFi": null,
+        "hasUSB": null,
+        "hasAC": null,
+        "model": "Irisbus Citelis 12M",
+        "isArchived": true,
+        "status": "renumberedOrTransferredWithinCity",
+        "equipmentSourceUrl": null,
+        "serialNumber": "306",
+        "builtDate": "2008",
+        "since": "2011",
+        "until": "2012",
+        "remarks": "2011 ex MPK. 2012 to ŚKA; 2013 to Żory, 24; 2016 to SZO 9J25; 2017 to Ruda Śląska, 7 / STA 61007; 2017 to SK 220LA; 2019 to Opatów, 533; 2020 to Ruda Śląska, 3"
+      }
+    ],
+    "277": [
+      {
+        "licensePlate": "PUK 2751",
+        "driveType": "diesel",
+        "productionYear": 1998,
+        "hasWiFi": null,
+        "hasUSB": null,
+        "hasAC": null,
+        "model": "MAN A10 NL222",
+        "isArchived": true,
+        "status": "scrapped",
+        "equipmentSourceUrl": null,
+        "serialNumber": "7",
+        "builtDate": "1998",
+        "since": "12.2011",
+        "scrapped": "2013",
+        "remarks": "12.2011 ex MPK; 11.2011 ex Bełchatów, 01"
+      }
+    ],
+    "278": [
+      {
+        "licensePlate": "PUK 2753",
+        "driveType": "diesel",
+        "productionYear": 1998,
+        "hasWiFi": null,
+        "hasUSB": null,
+        "hasAC": null,
+        "model": "MAN A10 NL222",
+        "isArchived": true,
+        "status": "renumberedOrTransferredWithinCity",
+        "equipmentSourceUrl": null,
+        "serialNumber": "3519",
+        "builtDate": "1998",
+        "since": "12.2011",
+        "remarks": "12.2011 ex MPK; 11.2011 ex Bełchatów, 03. 2012 to ŚKA; 2013 to Bełchatów, 03"
+      }
+    ],
+    "279": [
+      {
+        "licensePlate": "EBE 38AL",
+        "driveType": "diesel",
+        "productionYear": 1998,
+        "hasWiFi": null,
+        "hasUSB": null,
+        "hasAC": null,
+        "model": "MAN A10 NL222",
+        "isArchived": true,
+        "status": "renumberedOrTransferredWithinCity",
+        "equipmentSourceUrl": null,
+        "serialNumber": "15",
+        "builtDate": "1998",
+        "since": "2011",
+        "remarks": "2011 ex MPK; 2011 ex Bełchatów, 08; 2002 ex PUK 2758. 2012 to ŚKA"
+      }
+    ],
+    "280": [
+      {
+        "licensePlate": "DB 99650",
+        "driveType": "diesel",
+        "productionYear": 1991,
+        "hasWiFi": null,
+        "hasUSB": null,
+        "hasAC": null,
+        "model": "Gräf & Stift J05 GSNL202 M11",
+        "isArchived": true,
+        "status": "scrapped",
+        "equipmentSourceUrl": null,
+        "serialNumber": "11",
+        "builtDate": "1991",
+        "since": "02.2012",
+        "scrapped": "2013",
+        "remarks": "02.2012 ex Świdnica, 31 / DSW 00387; 2008 ex Innsbruck, 928 / I-928 IBK"
+      }
+    ],
+    "281": [
+      {
+        "licensePlate": "DW 6942L",
+        "driveType": "diesel",
+        "productionYear": 1994,
+        "hasWiFi": null,
+        "hasUSB": null,
+        "hasAC": null,
+        "model": "Mercedes-Benz O405N",
+        "isArchived": true,
+        "status": "transferredToAnotherCity",
+        "equipmentSourceUrl": null,
+        "serialNumber": "77484",
+        "builtDate": "1994",
+        "since": "02.2012",
+        "remarks": "02.2012 ex Wrocław, 522; 2008 ex MPK; 2008 ex DLA; 2004 ex WB 14039; 2001 ex Łódź, 1457 / LFP 5262. 03.2012 to Wrocław, 522"
+      }
+    ],
+    "282": [
+      {
+        "licensePlate": "DB 99487",
+        "driveType": "diesel",
+        "productionYear": 1993,
+        "hasWiFi": null,
+        "hasUSB": null,
+        "hasAC": null,
+        "model": "MAN A11 NG272",
+        "isArchived": true,
+        "status": "scrapped",
+        "equipmentSourceUrl": null,
+        "serialNumber": "290",
+        "builtDate": "1993",
+        "since": "03.2012",
+        "scrapped": "2013",
+        "remarks": "03.2012 ex Świdnica, 21 / DSW 56V2; 2007 ex München, 5737 / M-MA 8937"
+      }
+    ],
+    "283": [
+      {
+        "licensePlate": "DB 99594",
+        "driveType": "diesel",
+        "productionYear": 1993,
+        "hasWiFi": null,
+        "hasUSB": null,
+        "hasAC": null,
+        "model": "MAN A11 NG272",
+        "isArchived": true,
+        "status": "scrapped",
+        "equipmentSourceUrl": null,
+        "serialNumber": "292",
+        "builtDate": "1993",
+        "since": "03.2012",
+        "scrapped": "2013",
+        "remarks": "03.2012 ex Świdnica, 22 / DSW 68H4; 2007 ex München, 5739 / M-MA 8939"
+      }
+    ],
+    "284": [
+      {
+        "licensePlate": "RSA 13XV",
+        "driveType": "diesel",
+        "productionYear": 2010,
+        "hasWiFi": null,
+        "hasUSB": null,
+        "hasAC": null,
+        "model": "Autosan Sancity M12LF",
+        "isArchived": true,
+        "status": "transferredToAnotherCity",
+        "equipmentSourceUrl": null,
+        "serialNumber": "1",
+        "builtDate": "2010",
+        "since": "09.2012",
+        "remarks": "09.2012 ex Lublin, 1706; 07.2012 ex Sanok. 12.2012 to Wrocław, 011; 2015 to Zduńska Wola, EZD SP57; 2023 to Z 16; 2025 to Skarżysko-Kamienna, 477 / TSK 59137"
+      }
+    ]
+  },
+  "ŚKA": {
+    "101": [
+      {
+        "licensePlate": "DB 4917A",
+        "driveType": "diesel",
+        "productionYear": 2012,
+        "hasWiFi": null,
+        "hasUSB": null,
+        "hasAC": false,
+        "model": "Solaris Urbino III 18",
+        "isArchived": false,
+        "status": "inOperation",
+        "equipmentSourceUrl": "https://dziennik.walbrzych.pl/goraco-i-duszno-w-autobusach-nie-ma-co-liczyc-ze-bedzie-lepiej/",
+        "serialNumber": "11326",
+        "builtDate": "2012",
+        "since": "12.2012",
+        "remarks": "12.2012 ex MZUK"
+      }
+    ],
+    "102": [
+      {
+        "licensePlate": "DB 4978A",
+        "driveType": "diesel",
+        "productionYear": 2012,
+        "hasWiFi": null,
+        "hasUSB": null,
+        "hasAC": false,
+        "model": "Solaris Urbino III 18",
+        "isArchived": false,
+        "status": "inOperation",
+        "equipmentSourceUrl": "https://dziennik.walbrzych.pl/goraco-i-duszno-w-autobusach-nie-ma-co-liczyc-ze-bedzie-lepiej/",
+        "serialNumber": "11327",
+        "builtDate": "2012",
+        "since": "12.2012",
+        "remarks": "12.2012 ex MZUK"
+      }
+    ],
+    "103": [
+      {
+        "licensePlate": "DB 4979A",
+        "driveType": "diesel",
+        "productionYear": 2012,
+        "hasWiFi": null,
+        "hasUSB": null,
+        "hasAC": false,
+        "model": "Solaris Urbino III 18",
+        "isArchived": false,
+        "status": "inOperation",
+        "equipmentSourceUrl": "https://dziennik.walbrzych.pl/goraco-i-duszno-w-autobusach-nie-ma-co-liczyc-ze-bedzie-lepiej/",
+        "serialNumber": "11328",
+        "builtDate": "2012",
+        "since": "12.2012",
+        "remarks": "12.2012 ex MZUK"
+      }
+    ],
+    "104": [
+      {
+        "licensePlate": "DB 4918A",
+        "driveType": "diesel",
+        "productionYear": 2012,
+        "hasWiFi": null,
+        "hasUSB": null,
+        "hasAC": false,
+        "model": "Solaris Urbino III 12",
+        "isArchived": false,
+        "status": "inOperation",
+        "equipmentSourceUrl": "https://dziennik.walbrzych.pl/goraco-i-duszno-w-autobusach-nie-ma-co-liczyc-ze-bedzie-lepiej/",
+        "serialNumber": "11329",
+        "builtDate": "2012",
+        "since": "12.2012",
+        "remarks": "12.2012 ex MZUK"
+      }
+    ],
+    "105": [
+      {
+        "licensePlate": "DB 0751A",
+        "driveType": "diesel",
+        "productionYear": 2012,
+        "hasWiFi": null,
+        "hasUSB": null,
+        "hasAC": false,
+        "model": "Solaris Urbino III 12",
+        "isArchived": false,
+        "status": "inOperation",
+        "equipmentSourceUrl": "https://dziennik.walbrzych.pl/goraco-i-duszno-w-autobusach-nie-ma-co-liczyc-ze-bedzie-lepiej/",
+        "serialNumber": "11330",
+        "builtDate": "2012",
+        "since": "12.2012",
+        "remarks": "12.2012 ex MZUK"
+      }
+    ],
+    "106": [
+      {
+        "licensePlate": "DB 0753A",
+        "driveType": "diesel",
+        "productionYear": 2012,
+        "hasWiFi": null,
+        "hasUSB": null,
+        "hasAC": false,
+        "model": "Solaris Urbino III 12",
+        "isArchived": false,
+        "status": "inOperation",
+        "equipmentSourceUrl": "https://dziennik.walbrzych.pl/goraco-i-duszno-w-autobusach-nie-ma-co-liczyc-ze-bedzie-lepiej/",
+        "serialNumber": "11331",
+        "builtDate": "2012",
+        "since": "12.2012",
+        "remarks": "12.2012 ex MZUK"
+      }
+    ],
+    "107": [
+      {
+        "licensePlate": "DB 0752A",
+        "driveType": "diesel",
+        "productionYear": 2012,
+        "hasWiFi": null,
+        "hasUSB": null,
+        "hasAC": false,
+        "model": "Solaris Urbino III 12",
+        "isArchived": false,
+        "status": "inOperation",
+        "equipmentSourceUrl": "https://dziennik.walbrzych.pl/goraco-i-duszno-w-autobusach-nie-ma-co-liczyc-ze-bedzie-lepiej/",
+        "serialNumber": "11332",
+        "builtDate": "2012",
+        "since": "12.2012",
+        "remarks": "12.2012 ex MZUK"
+      }
+    ],
+    "108": [
+      {
+        "licensePlate": "DB 5094A",
+        "driveType": "diesel",
+        "productionYear": 2012,
+        "hasWiFi": null,
+        "hasUSB": null,
+        "hasAC": false,
+        "model": "Solaris Urbino III 12",
+        "isArchived": false,
+        "status": "inOperation",
+        "equipmentSourceUrl": "https://dziennik.walbrzych.pl/goraco-i-duszno-w-autobusach-nie-ma-co-liczyc-ze-bedzie-lepiej/",
+        "serialNumber": "11333",
+        "builtDate": "2012",
+        "since": "12.2012",
+        "remarks": "12.2012 ex MZUK"
+      }
+    ],
+    "109": [
+      {
+        "licensePlate": "DB 4976A",
+        "driveType": "diesel",
+        "productionYear": 2012,
+        "hasWiFi": null,
+        "hasUSB": null,
+        "hasAC": false,
+        "model": "Solaris Urbino III 12",
+        "isArchived": false,
+        "status": "inOperation",
+        "equipmentSourceUrl": "https://dziennik.walbrzych.pl/goraco-i-duszno-w-autobusach-nie-ma-co-liczyc-ze-bedzie-lepiej/",
+        "serialNumber": "11334",
+        "builtDate": "2012",
+        "since": "12.2012",
+        "remarks": "12.2012 ex MZUK"
+      }
+    ],
+    "110": [
+      {
+        "licensePlate": "DB 4970A",
+        "driveType": "diesel",
+        "productionYear": 2012,
+        "hasWiFi": null,
+        "hasUSB": null,
+        "hasAC": false,
+        "model": "Solaris Urbino III 12",
+        "isArchived": false,
+        "status": "inOperation",
+        "equipmentSourceUrl": "https://dziennik.walbrzych.pl/goraco-i-duszno-w-autobusach-nie-ma-co-liczyc-ze-bedzie-lepiej/",
+        "serialNumber": "11335",
+        "builtDate": "2012",
+        "since": "12.2012",
+        "remarks": "12.2012 ex MZUK"
+      }
+    ],
+    "111": [
+      {
+        "licensePlate": "DB 4969A",
+        "driveType": "diesel",
+        "productionYear": 2012,
+        "hasWiFi": null,
+        "hasUSB": null,
+        "hasAC": false,
+        "model": "Solaris Urbino III 12",
+        "isArchived": false,
+        "status": "inOperation",
+        "equipmentSourceUrl": "https://dziennik.walbrzych.pl/goraco-i-duszno-w-autobusach-nie-ma-co-liczyc-ze-bedzie-lepiej/",
+        "serialNumber": "11336",
+        "builtDate": "2012",
+        "since": "12.2012",
+        "remarks": "12.2012 ex MZUK"
+      }
+    ],
+    "112": [
+      {
+        "licensePlate": "DB 4517A",
+        "driveType": "diesel",
+        "productionYear": 2012,
+        "hasWiFi": null,
+        "hasUSB": null,
+        "hasAC": false,
+        "model": "Solaris Urbino III 12",
+        "isArchived": false,
+        "status": "inOperation",
+        "equipmentSourceUrl": "https://dziennik.walbrzych.pl/goraco-i-duszno-w-autobusach-nie-ma-co-liczyc-ze-bedzie-lepiej/",
+        "serialNumber": "11337",
+        "builtDate": "2012",
+        "since": "12.2012",
+        "remarks": "12.2012 ex MZUK"
+      }
+    ],
+    "113": [
+      {
+        "licensePlate": "DB 4916A",
+        "driveType": "diesel",
+        "productionYear": 2012,
+        "hasWiFi": null,
+        "hasUSB": null,
+        "hasAC": false,
+        "model": "Solaris Urbino III 12",
+        "isArchived": false,
+        "status": "inOperation",
+        "equipmentSourceUrl": "https://dziennik.walbrzych.pl/goraco-i-duszno-w-autobusach-nie-ma-co-liczyc-ze-bedzie-lepiej/",
+        "serialNumber": "11338",
+        "builtDate": "2012",
+        "since": "12.2012",
+        "remarks": "12.2012 ex MZUK"
+      }
+    ],
+    "114": [
+      {
+        "licensePlate": "DB 5096A",
+        "driveType": "diesel",
+        "productionYear": 2012,
+        "hasWiFi": null,
+        "hasUSB": null,
+        "hasAC": false,
+        "model": "Solaris Urbino III 12",
+        "isArchived": false,
+        "status": "inOperation",
+        "equipmentSourceUrl": "https://dziennik.walbrzych.pl/goraco-i-duszno-w-autobusach-nie-ma-co-liczyc-ze-bedzie-lepiej/",
+        "serialNumber": "11339",
+        "builtDate": "2012",
+        "since": "12.2012",
+        "remarks": "12.2012 ex MZUK"
+      }
+    ],
+    "115": [
+      {
+        "licensePlate": "DB 5095A",
+        "driveType": "diesel",
+        "productionYear": 2012,
+        "hasWiFi": null,
+        "hasUSB": null,
+        "hasAC": false,
+        "model": "Solaris Urbino III 12",
+        "isArchived": false,
+        "status": "inOperation",
+        "equipmentSourceUrl": "https://dziennik.walbrzych.pl/goraco-i-duszno-w-autobusach-nie-ma-co-liczyc-ze-bedzie-lepiej/",
+        "serialNumber": "11340",
+        "builtDate": "2012",
+        "since": "12.2012",
+        "remarks": "12.2012 ex MZUK"
+      }
+    ],
+    "116": [
+      {
+        "licensePlate": "DB 0754A",
+        "driveType": "diesel",
+        "productionYear": 2012,
+        "hasWiFi": null,
+        "hasUSB": null,
+        "hasAC": false,
+        "model": "Solaris Urbino III 12",
+        "isArchived": false,
+        "status": "inOperation",
+        "equipmentSourceUrl": "https://dziennik.walbrzych.pl/goraco-i-duszno-w-autobusach-nie-ma-co-liczyc-ze-bedzie-lepiej/",
+        "serialNumber": "11341",
+        "builtDate": "2012",
+        "since": "12.2012",
+        "remarks": "12.2012 ex MZUK"
+      }
+    ],
+    "117": [
+      {
+        "licensePlate": "DB 4972A",
+        "driveType": "diesel",
+        "productionYear": 2012,
+        "hasWiFi": null,
+        "hasUSB": null,
+        "hasAC": false,
+        "model": "Solaris Urbino III 12",
+        "isArchived": false,
+        "status": "inOperation",
+        "equipmentSourceUrl": "https://dziennik.walbrzych.pl/goraco-i-duszno-w-autobusach-nie-ma-co-liczyc-ze-bedzie-lepiej/",
+        "serialNumber": "11342",
+        "builtDate": "2012",
+        "since": "12.2012",
+        "remarks": "12.2012 ex MZUK"
+      }
+    ],
+    "118": [
+      {
+        "licensePlate": "DB 4971A",
+        "driveType": "diesel",
+        "productionYear": 2012,
+        "hasWiFi": null,
+        "hasUSB": null,
+        "hasAC": false,
+        "model": "Solaris Urbino III 12",
+        "isArchived": false,
+        "status": "inOperation",
+        "equipmentSourceUrl": "https://dziennik.walbrzych.pl/goraco-i-duszno-w-autobusach-nie-ma-co-liczyc-ze-bedzie-lepiej/",
+        "serialNumber": "11343",
+        "builtDate": "2012",
+        "since": "12.2012",
+        "remarks": "12.2012 ex MZUK"
+      }
+    ],
+    "119": [
+      {
+        "licensePlate": "DB 4915A",
+        "driveType": "diesel",
+        "productionYear": 2012,
+        "hasWiFi": null,
+        "hasUSB": null,
+        "hasAC": false,
+        "model": "Solaris Urbino III 12",
+        "isArchived": false,
+        "status": "inOperation",
+        "equipmentSourceUrl": "https://dziennik.walbrzych.pl/goraco-i-duszno-w-autobusach-nie-ma-co-liczyc-ze-bedzie-lepiej/",
+        "serialNumber": "11344",
+        "builtDate": "2012",
+        "since": "12.2012",
+        "remarks": "12.2012 ex MZUK"
+      }
+    ],
+    "120": [
+      {
+        "licensePlate": "DB 4977A",
+        "driveType": "diesel",
+        "productionYear": 2012,
+        "hasWiFi": null,
+        "hasUSB": null,
+        "hasAC": false,
+        "model": "Solaris Urbino III 12",
+        "isArchived": false,
+        "status": "inOperation",
+        "equipmentSourceUrl": "https://dziennik.walbrzych.pl/goraco-i-duszno-w-autobusach-nie-ma-co-liczyc-ze-bedzie-lepiej/",
+        "serialNumber": "11345",
+        "builtDate": "2012",
+        "since": "12.2012",
+        "remarks": "12.2012 ex MZUK"
+      }
+    ],
+    "301": [
+      {
+        "licensePlate": "KR 974UW",
+        "driveType": "diesel",
+        "productionYear": 2013,
+        "hasWiFi": null,
+        "hasUSB": null,
+        "hasAC": false,
+        "model": "Solaris Urbino III 12",
+        "isArchived": false,
+        "status": "inOperation",
+        "equipmentSourceUrl": "https://dziennik.walbrzych.pl/goraco-i-duszno-w-autobusach-nie-ma-co-liczyc-ze-bedzie-lepiej/",
+        "serialNumber": "11815",
+        "builtDate": "2013"
+      }
+    ],
+    "302": [
+      {
+        "licensePlate": "KR 337VA",
+        "driveType": "diesel",
+        "productionYear": 2013,
+        "hasWiFi": null,
+        "hasUSB": null,
+        "hasAC": false,
+        "model": "Solaris Urbino III 12",
+        "isArchived": false,
+        "status": "inOperation",
+        "equipmentSourceUrl": "https://dziennik.walbrzych.pl/goraco-i-duszno-w-autobusach-nie-ma-co-liczyc-ze-bedzie-lepiej/",
+        "serialNumber": "11816",
+        "builtDate": "2013"
+      }
+    ],
+    "303": [
+      {
+        "licensePlate": "KR 317VA",
+        "driveType": "diesel",
+        "productionYear": 2013,
+        "hasWiFi": null,
+        "hasUSB": null,
+        "hasAC": false,
+        "model": "Solaris Urbino III 12",
+        "isArchived": false,
+        "status": "inOperation",
+        "equipmentSourceUrl": "https://dziennik.walbrzych.pl/goraco-i-duszno-w-autobusach-nie-ma-co-liczyc-ze-bedzie-lepiej/",
+        "serialNumber": "11817",
+        "builtDate": "2013"
+      }
+    ],
+    "304": [
+      {
+        "licensePlate": "KR 538UF",
+        "driveType": "diesel",
+        "productionYear": 2013,
+        "hasWiFi": null,
+        "hasUSB": null,
+        "hasAC": false,
+        "model": "Solaris Urbino III 12",
+        "isArchived": false,
+        "status": "inOperation",
+        "equipmentSourceUrl": "https://dziennik.walbrzych.pl/goraco-i-duszno-w-autobusach-nie-ma-co-liczyc-ze-bedzie-lepiej/",
+        "serialNumber": "11818",
+        "builtDate": "2013"
+      }
+    ],
+    "305": [
+      {
+        "licensePlate": "KR 639UF",
+        "driveType": "diesel",
+        "productionYear": 2013,
+        "hasWiFi": null,
+        "hasUSB": null,
+        "hasAC": false,
+        "model": "Solaris Urbino III 12",
+        "isArchived": false,
+        "status": "inOperation",
+        "equipmentSourceUrl": "https://dziennik.walbrzych.pl/goraco-i-duszno-w-autobusach-nie-ma-co-liczyc-ze-bedzie-lepiej/",
+        "serialNumber": "11832",
+        "builtDate": "2013"
+      }
+    ],
+    "307": [
+      {
+        "licensePlate": "KR 655UF",
+        "driveType": "diesel",
+        "productionYear": 2013,
+        "hasWiFi": null,
+        "hasUSB": null,
+        "hasAC": false,
+        "model": "Solaris Urbino III 12",
+        "isArchived": false,
+        "status": "inOperation",
+        "equipmentSourceUrl": "https://dziennik.walbrzych.pl/goraco-i-duszno-w-autobusach-nie-ma-co-liczyc-ze-bedzie-lepiej/",
+        "serialNumber": "11826",
+        "builtDate": "2013"
+      }
+    ],
+    "309": [
+      {
+        "licensePlate": "KR 552VA",
+        "driveType": "diesel",
+        "productionYear": 2013,
+        "hasWiFi": null,
+        "hasUSB": null,
+        "hasAC": false,
+        "model": "Solaris Urbino III 12",
+        "isArchived": false,
+        "status": "inOperation",
+        "equipmentSourceUrl": "https://dziennik.walbrzych.pl/goraco-i-duszno-w-autobusach-nie-ma-co-liczyc-ze-bedzie-lepiej/",
+        "serialNumber": "11820",
+        "builtDate": "2013"
+      }
+    ],
+    "310": [
+      {
+        "licensePlate": "KR 998UW",
+        "driveType": "diesel",
+        "productionYear": 2013,
+        "hasWiFi": null,
+        "hasUSB": null,
+        "hasAC": false,
+        "model": "Solaris Urbino III 12",
+        "isArchived": false,
+        "status": "inOperation",
+        "equipmentSourceUrl": "https://dziennik.walbrzych.pl/goraco-i-duszno-w-autobusach-nie-ma-co-liczyc-ze-bedzie-lepiej/",
+        "serialNumber": "11819",
+        "builtDate": "2013"
+      }
+    ],
+    "311": [
+      {
+        "licensePlate": "KR 533VA",
+        "driveType": "diesel",
+        "productionYear": 2013,
+        "hasWiFi": null,
+        "hasUSB": null,
+        "hasAC": false,
+        "model": "Solaris Urbino III 12",
+        "isArchived": false,
+        "status": "inOperation",
+        "equipmentSourceUrl": "https://dziennik.walbrzych.pl/goraco-i-duszno-w-autobusach-nie-ma-co-liczyc-ze-bedzie-lepiej/",
+        "serialNumber": "11822",
+        "builtDate": "2013"
+      }
+    ],
+    "312": [
+      {
+        "licensePlate": "KR 497VA",
+        "driveType": "diesel",
+        "productionYear": 2013,
+        "hasWiFi": null,
+        "hasUSB": null,
+        "hasAC": false,
+        "model": "Solaris Urbino III 12",
+        "isArchived": false,
+        "status": "inOperation",
+        "equipmentSourceUrl": "https://dziennik.walbrzych.pl/goraco-i-duszno-w-autobusach-nie-ma-co-liczyc-ze-bedzie-lepiej/",
+        "serialNumber": "11824",
+        "builtDate": "2013"
+      }
+    ],
+    "313": [
+      {
+        "licensePlate": "KR 609VA",
+        "driveType": "diesel",
+        "productionYear": 2013,
+        "hasWiFi": null,
+        "hasUSB": null,
+        "hasAC": false,
+        "model": "Solaris Urbino III 12",
+        "isArchived": false,
+        "status": "inOperation",
+        "equipmentSourceUrl": "https://dziennik.walbrzych.pl/goraco-i-duszno-w-autobusach-nie-ma-co-liczyc-ze-bedzie-lepiej/",
+        "serialNumber": "11821",
+        "builtDate": "2013"
+      }
+    ],
+    "314": [
+      {
+        "licensePlate": "KR 562UW",
+        "driveType": "diesel",
+        "productionYear": 2013,
+        "hasWiFi": null,
+        "hasUSB": null,
+        "hasAC": false,
+        "model": "Solaris Urbino III 12",
+        "isArchived": false,
+        "status": "inOperation",
+        "equipmentSourceUrl": "https://dziennik.walbrzych.pl/goraco-i-duszno-w-autobusach-nie-ma-co-liczyc-ze-bedzie-lepiej/",
+        "serialNumber": "11823",
+        "builtDate": "2013",
+        "since": "2013"
+      }
+    ],
+    "315": [
+      {
+        "licensePlate": "KR 465UF",
+        "driveType": "diesel",
+        "productionYear": 2013,
+        "hasWiFi": null,
+        "hasUSB": null,
+        "hasAC": false,
+        "model": "Solaris Urbino III 12",
+        "isArchived": false,
+        "status": "inOperation",
+        "equipmentSourceUrl": "https://dziennik.walbrzych.pl/goraco-i-duszno-w-autobusach-nie-ma-co-liczyc-ze-bedzie-lepiej/",
+        "serialNumber": "11832",
+        "builtDate": "2013",
+        "since": "2013"
+      }
+    ],
+    "316": [
+      {
+        "licensePlate": "KR 765UF",
+        "driveType": "diesel",
+        "productionYear": 2013,
+        "hasWiFi": null,
+        "hasUSB": null,
+        "hasAC": false,
+        "model": "Solaris Urbino III 12",
+        "isArchived": false,
+        "status": "inOperation",
+        "equipmentSourceUrl": "https://dziennik.walbrzych.pl/goraco-i-duszno-w-autobusach-nie-ma-co-liczyc-ze-bedzie-lepiej/",
+        "serialNumber": "11836",
+        "builtDate": "2013",
+        "since": "2013"
+      }
+    ],
+    "317": [
+      {
+        "licensePlate": "KR 831UF",
+        "driveType": "diesel",
+        "productionYear": 2013,
+        "hasWiFi": null,
+        "hasUSB": null,
+        "hasAC": false,
+        "model": "Solaris Urbino III 12",
+        "isArchived": false,
+        "status": "inOperation",
+        "equipmentSourceUrl": "https://dziennik.walbrzych.pl/goraco-i-duszno-w-autobusach-nie-ma-co-liczyc-ze-bedzie-lepiej/",
+        "serialNumber": "11835",
+        "builtDate": "2013",
+        "since": "2013"
+      }
+    ],
+    "318": [
+      {
+        "licensePlate": "SZO 79J5",
+        "driveType": "diesel",
+        "productionYear": 2013,
+        "hasWiFi": null,
+        "hasUSB": null,
+        "hasAC": false,
+        "model": "Solaris Urbino III 12",
+        "isArchived": false,
+        "status": "inOperation",
+        "equipmentSourceUrl": "https://dziennik.walbrzych.pl/goraco-i-duszno-w-autobusach-nie-ma-co-liczyc-ze-bedzie-lepiej/",
+        "serialNumber": "11837",
+        "builtDate": "2013",
+        "since": "2018",
+        "remarks": "2018 ex KR 463UF"
+      },
+      {
+        "licensePlate": "KR 463UF",
+        "driveType": "diesel",
+        "productionYear": 2013,
+        "hasWiFi": null,
+        "hasUSB": null,
+        "hasAC": false,
+        "model": "Solaris Urbino III 12",
+        "isArchived": true,
+        "status": "plateChanged",
+        "equipmentSourceUrl": "https://dziennik.walbrzych.pl/goraco-i-duszno-w-autobusach-nie-ma-co-liczyc-ze-bedzie-lepiej/",
+        "serialNumber": "11837",
+        "builtDate": "2013",
+        "since": "2013",
+        "remarks": "2018 to SZO 79J5"
+      }
+    ],
+    "319": [
+      {
+        "licensePlate": "SZO 80J5",
+        "driveType": "diesel",
+        "productionYear": 2013,
+        "hasWiFi": null,
+        "hasUSB": null,
+        "hasAC": false,
+        "model": "Solaris Urbino III 12",
+        "isArchived": false,
+        "status": "inOperation",
+        "equipmentSourceUrl": "https://dziennik.walbrzych.pl/goraco-i-duszno-w-autobusach-nie-ma-co-liczyc-ze-bedzie-lepiej/",
+        "serialNumber": "11834",
+        "builtDate": "2013",
+        "since": "2018",
+        "remarks": "2018 ex KR 748UF"
+      },
+      {
+        "licensePlate": "KR 748UF",
+        "driveType": "diesel",
+        "productionYear": 2013,
+        "hasWiFi": null,
+        "hasUSB": null,
+        "hasAC": false,
+        "model": "Solaris Urbino III 12",
+        "isArchived": true,
+        "status": "plateChanged",
+        "equipmentSourceUrl": "https://dziennik.walbrzych.pl/goraco-i-duszno-w-autobusach-nie-ma-co-liczyc-ze-bedzie-lepiej/",
+        "serialNumber": "11834",
+        "builtDate": "2013",
+        "since": "2013",
+        "remarks": "2018 to SZO 80J5"
+      }
+    ],
+    "320": [
+      {
+        "licensePlate": "KR 609UF",
+        "driveType": "diesel",
+        "productionYear": 2013,
+        "hasWiFi": null,
+        "hasUSB": null,
+        "hasAC": false,
+        "model": "Solaris Urbino III 12",
+        "isArchived": false,
+        "status": "inOperation",
+        "equipmentSourceUrl": "https://dziennik.walbrzych.pl/goraco-i-duszno-w-autobusach-nie-ma-co-liczyc-ze-bedzie-lepiej/",
+        "serialNumber": "11838",
+        "builtDate": "2013",
+        "since": "2013"
+      }
+    ],
+    "321": [
+      {
+        "licensePlate": "KR 570VA",
+        "driveType": "diesel",
+        "productionYear": 2013,
+        "hasWiFi": null,
+        "hasUSB": null,
+        "hasAC": false,
+        "model": "Solaris Urbino III 12",
+        "isArchived": false,
+        "status": "inOperation",
+        "equipmentSourceUrl": "https://dziennik.walbrzych.pl/goraco-i-duszno-w-autobusach-nie-ma-co-liczyc-ze-bedzie-lepiej/",
+        "serialNumber": "11829",
+        "builtDate": "2013",
+        "since": "2013"
+      }
+    ],
+    "322": [
+      {
+        "licensePlate": "KR 879VA",
+        "driveType": "diesel",
+        "productionYear": 2013,
+        "hasWiFi": null,
+        "hasUSB": null,
+        "hasAC": false,
+        "model": "Solaris Urbino III 12",
+        "isArchived": false,
+        "status": "inOperation",
+        "equipmentSourceUrl": "https://dziennik.walbrzych.pl/goraco-i-duszno-w-autobusach-nie-ma-co-liczyc-ze-bedzie-lepiej/",
+        "serialNumber": "11831",
+        "builtDate": "2013",
+        "since": "2013"
+      }
+    ],
+    "323": [
+      {
+        "licensePlate": "KR 468VA",
+        "driveType": "diesel",
+        "productionYear": 2013,
+        "hasWiFi": null,
+        "hasUSB": null,
+        "hasAC": false,
+        "model": "Solaris Urbino III 12",
+        "isArchived": false,
+        "status": "inOperation",
+        "equipmentSourceUrl": "https://dziennik.walbrzych.pl/goraco-i-duszno-w-autobusach-nie-ma-co-liczyc-ze-bedzie-lepiej/",
+        "serialNumber": "11830",
+        "builtDate": "2013",
+        "since": "2013"
+      }
+    ],
+    "324": [
+      {
+        "licensePlate": "KR 709VA",
+        "driveType": "diesel",
+        "productionYear": 2013,
+        "hasWiFi": null,
+        "hasUSB": null,
+        "hasAC": false,
+        "model": "Solaris Urbino III 12",
+        "isArchived": false,
+        "status": "inOperation",
+        "equipmentSourceUrl": "https://dziennik.walbrzych.pl/goraco-i-duszno-w-autobusach-nie-ma-co-liczyc-ze-bedzie-lepiej/",
+        "serialNumber": "11833",
+        "builtDate": "2013",
+        "since": "2013"
+      }
+    ],
+    "325": [
+      {
+        "licensePlate": "SZO 1S62",
+        "driveType": "diesel",
+        "productionYear": 2002,
+        "hasWiFi": null,
+        "hasUSB": null,
+        "hasAC": false,
+        "model": "Solaris Urbino II 12",
+        "isArchived": false,
+        "status": "inOperation",
+        "equipmentSourceUrl": "https://dziennik.walbrzych.pl/goraco-i-duszno-w-autobusach-nie-ma-co-liczyc-ze-bedzie-lepiej/",
+        "serialNumber": "1127",
+        "builtDate": "2002",
+        "since": "≥ 2012",
+        "remarks": "2012 ex 12; 2012 ex Bolechowo-Osiedle; 2011 ex Tychy, 177 / ST 17727"
+      }
+    ],
+    "327": [
+      {
+        "licensePlate": "SM 63168",
+        "driveType": "diesel",
+        "productionYear": 2006,
+        "hasWiFi": null,
+        "hasUSB": null,
+        "hasAC": false,
+        "model": "Solaris Urbino III 12",
+        "isArchived": false,
+        "status": "inOperation",
+        "equipmentSourceUrl": "https://dziennik.walbrzych.pl/goraco-i-duszno-w-autobusach-nie-ma-co-liczyc-ze-bedzie-lepiej/",
+        "serialNumber": "1455",
+        "builtDate": "2006",
+        "since": "2013",
+        "remarks": "2013 ex Mysłowice, 16; 2012 ex Oslo, 646 / DL 51935"
+      }
+    ],
+    "328": [
+      {
+        "licensePlate": "KR 871YH",
+        "driveType": "diesel",
+        "productionYear": 2014,
+        "hasWiFi": null,
+        "hasUSB": null,
+        "hasAC": null,
+        "model": "Solaris Urbino III 12",
+        "isArchived": false,
+        "status": "inOperation",
+        "equipmentSourceUrl": null,
+        "serialNumber": "12973",
+        "builtDate": "2014"
+      }
+    ],
+    "329": [
+      {
+        "licensePlate": "KR 1E756",
+        "driveType": "diesel",
+        "productionYear": 2014,
+        "hasWiFi": null,
+        "hasUSB": null,
+        "hasAC": null,
+        "model": "Solaris Urbino III 12",
+        "isArchived": false,
+        "status": "inOperation",
+        "equipmentSourceUrl": null,
+        "serialNumber": "12972",
+        "builtDate": "2014"
+      }
+    ],
+    "330": [
+      {
+        "licensePlate": "KR 1E755",
+        "driveType": "diesel",
+        "productionYear": 2014,
+        "hasWiFi": null,
+        "hasUSB": null,
+        "hasAC": null,
+        "model": "Solaris Urbino III 12",
+        "isArchived": false,
+        "status": "inOperation",
+        "equipmentSourceUrl": null,
+        "serialNumber": "12968",
+        "builtDate": "2014"
+      }
+    ],
+    "331": [
+      {
+        "licensePlate": "KR 4H672",
+        "driveType": "diesel",
+        "productionYear": 2012,
+        "hasWiFi": null,
+        "hasUSB": null,
+        "hasAC": false,
+        "model": "Solaris Urbino III 12",
+        "isArchived": false,
+        "status": "inOperation",
+        "equipmentSourceUrl": "https://dziennik.walbrzych.pl/goraco-i-duszno-w-autobusach-nie-ma-co-liczyc-ze-bedzie-lepiej/",
+        "serialNumber": "10782",
+        "builtDate": "2012",
+        "since": "2015",
+        "remarks": "2015 ex Ruda Śląska, 09 / PO 327TS"
+      }
+    ],
+    "332": [
+      {
+        "licensePlate": "DB 1467J",
+        "driveType": "diesel",
+        "productionYear": 2005,
+        "hasWiFi": null,
+        "hasUSB": null,
+        "hasAC": null,
+        "model": "Solaris Urbino III 12",
+        "isArchived": false,
+        "status": "inOperation",
+        "equipmentSourceUrl": null,
+        "serialNumber": "1445",
+        "builtDate": "2005",
+        "since": "2020",
+        "remarks": "2020 ex Warsaw, WZ 0127U; 2017 ex Rosenheim, RO-VK 17"
+      },
+      {
+        "licensePlate": "KR 8AN38",
+        "driveType": "CNG",
+        "productionYear": 2017,
+        "hasWiFi": null,
+        "hasUSB": null,
+        "hasAC": null,
+        "model": "Solaris Urbino IV 12 CNG",
+        "isArchived": true,
+        "status": "transferredToAnotherCity",
+        "equipmentSourceUrl": null,
+        "serialNumber": "17631",
+        "builtDate": "2017",
+        "since": "2020",
+        "until": "2020",
+        "remarks": "2020 ex Mysłowice, 508. 2020 to Mysłowice, 508; 2021 to SM 2093C; 28.08.2025 to Trzebinia, 28"
+      }
+    ],
+    "333": [
+      {
+        "licensePlate": "DB 2832J",
+        "driveType": "diesel",
+        "productionYear": 2008,
+        "hasWiFi": null,
+        "hasUSB": null,
+        "hasAC": null,
+        "model": "Solaris Urbino III 12",
+        "isArchived": false,
+        "status": "inOperation",
+        "equipmentSourceUrl": null,
+        "serialNumber": "1432",
+        "builtDate": "2008",
+        "since": "2020",
+        "remarks": "2020 ex Aarhus, 154 / XC 94 526"
+      }
+    ],
+    "334": [
+      {
+        "licensePlate": "DB 1378K",
+        "driveType": "diesel",
+        "productionYear": 2010,
+        "hasWiFi": null,
+        "hasUSB": null,
+        "hasAC": null,
+        "model": "Solaris Urbino III 12",
+        "isArchived": false,
+        "status": "inOperation",
+        "equipmentSourceUrl": null,
+        "serialNumber": "9031",
+        "builtDate": "2010",
+        "since": "2022",
+        "remarks": "2022 ex Czerwonak, PZ 039VP; 12.2019 ex Ebersberg, 2030 / EBE-JE 143"
+      }
+    ],
+    "335": [
+      {
+        "licensePlate": "DB 1920K",
+        "driveType": "diesel",
+        "productionYear": 2010,
+        "hasWiFi": null,
+        "hasUSB": null,
+        "hasAC": null,
+        "model": "Solaris Urbino III 12",
+        "isArchived": false,
+        "status": "inOperation",
+        "equipmentSourceUrl": null,
+        "serialNumber": "9030",
+        "builtDate": "2010",
+        "since": "26.05.2022",
+        "remarks": "01.2020 ex Ebersberg, 2029 / EBE-JE 142"
+      }
+    ],
+    "337": [
+      {
+        "licensePlate": "DB 1921K",
+        "driveType": "diesel",
+        "productionYear": 2013,
+        "hasWiFi": null,
+        "hasUSB": null,
+        "hasAC": null,
+        "model": "Solaris Urbino III 12",
+        "isArchived": false,
+        "status": "inOperation",
+        "equipmentSourceUrl": null,
+        "serialNumber": "11894",
+        "builtDate": "2013",
+        "since": "2022",
+        "remarks": "01.2022 ex Karlsruhe, KA-HT 648"
+      }
+    ],
+    "338": [
+      {
+        "licensePlate": "DB 2484K",
+        "driveType": "diesel",
+        "productionYear": 2013,
+        "hasWiFi": null,
+        "hasUSB": null,
+        "hasAC": null,
+        "model": "Solaris Urbino III 12",
+        "isArchived": false,
+        "status": "inOperation",
+        "equipmentSourceUrl": null,
+        "serialNumber": "11895",
+        "builtDate": "2013",
+        "since": "2022",
+        "remarks": "01.2022 ex Karlsruhe, KA-HT 647"
+      }
+    ],
+    "401": [
+      {
+        "licensePlate": "SZO 81J5",
+        "driveType": "diesel",
+        "productionYear": 2013,
+        "hasWiFi": null,
+        "hasUSB": null,
+        "hasAC": false,
+        "model": "Solaris Urbino III 18",
+        "isArchived": false,
+        "status": "inOperation",
+        "equipmentSourceUrl": "https://dziennik.walbrzych.pl/goraco-i-duszno-w-autobusach-nie-ma-co-liczyc-ze-bedzie-lepiej/",
+        "serialNumber": "11839",
+        "builtDate": "2013",
+        "since": "2018",
+        "remarks": "2018 ex KR 570UF"
+      },
+      {
+        "licensePlate": "KR 570UF",
+        "driveType": "diesel",
+        "productionYear": 2013,
+        "hasWiFi": null,
+        "hasUSB": null,
+        "hasAC": false,
+        "model": "Solaris Urbino III 18",
+        "isArchived": true,
+        "status": "plateChanged",
+        "equipmentSourceUrl": "https://dziennik.walbrzych.pl/goraco-i-duszno-w-autobusach-nie-ma-co-liczyc-ze-bedzie-lepiej/",
+        "serialNumber": "11839",
+        "builtDate": "2013",
+        "remarks": "2018 to SZO 81J5"
+      }
+    ],
+    "402": [
+      {
+        "licensePlate": "SZO 78J5",
+        "driveType": "diesel",
+        "productionYear": 2013,
+        "hasWiFi": null,
+        "hasUSB": null,
+        "hasAC": false,
+        "model": "Solaris Urbino III 18",
+        "isArchived": false,
+        "status": "inOperation",
+        "equipmentSourceUrl": "https://dziennik.walbrzych.pl/goraco-i-duszno-w-autobusach-nie-ma-co-liczyc-ze-bedzie-lepiej/",
+        "serialNumber": "11840",
+        "builtDate": "2013",
+        "since": "2018",
+        "remarks": "2018 ex KR 594UF"
+      },
+      {
+        "licensePlate": "KR 594UF",
+        "driveType": "diesel",
+        "productionYear": 2013,
+        "hasWiFi": null,
+        "hasUSB": null,
+        "hasAC": false,
+        "model": "Solaris Urbino III 18",
+        "isArchived": true,
+        "status": "plateChanged",
+        "equipmentSourceUrl": "https://dziennik.walbrzych.pl/goraco-i-duszno-w-autobusach-nie-ma-co-liczyc-ze-bedzie-lepiej/",
+        "serialNumber": "11840",
+        "builtDate": "2013",
+        "since": "2013",
+        "until": "2018",
+        "remarks": "2018 to SZO 78J5"
+      }
+    ],
+    "403": [
+      {
+        "licensePlate": "SY 5128K",
+        "driveType": "diesel",
+        "productionYear": 2013,
+        "hasWiFi": null,
+        "hasUSB": null,
+        "hasAC": false,
+        "model": "Solaris Urbino III 18",
+        "isArchived": false,
+        "status": "inOperation",
+        "equipmentSourceUrl": "https://dziennik.walbrzych.pl/goraco-i-duszno-w-autobusach-nie-ma-co-liczyc-ze-bedzie-lepiej/",
+        "serialNumber": "11841",
+        "builtDate": "2013",
+        "since": "2019",
+        "remarks": "2019 ex KR 991UW"
+      },
+      {
+        "licensePlate": "KR 991UW",
+        "driveType": "diesel",
+        "productionYear": 2013,
+        "hasWiFi": null,
+        "hasUSB": null,
+        "hasAC": false,
+        "model": "Solaris Urbino III 18",
+        "isArchived": true,
+        "status": "plateChanged",
+        "equipmentSourceUrl": "https://dziennik.walbrzych.pl/goraco-i-duszno-w-autobusach-nie-ma-co-liczyc-ze-bedzie-lepiej/",
+        "serialNumber": "11841",
+        "builtDate": "2013",
+        "since": "2013",
+        "until": "2019",
+        "remarks": "2019 to SY 5128K"
+      }
+    ],
+    "404": [
+      {
+        "licensePlate": "STA 2782A",
+        "driveType": "diesel",
+        "productionYear": 2013,
+        "hasWiFi": null,
+        "hasUSB": null,
+        "hasAC": false,
+        "model": "Solaris Urbino III 18",
+        "isArchived": false,
+        "status": "inOperation",
+        "equipmentSourceUrl": "https://dziennik.walbrzych.pl/goraco-i-duszno-w-autobusach-nie-ma-co-liczyc-ze-bedzie-lepiej/",
+        "serialNumber": "11842",
+        "builtDate": "2013",
+        "since": "2021",
+        "remarks": "2021 ex KR 458UF"
+      },
+      {
+        "licensePlate": "KR 458UF",
+        "driveType": "diesel",
+        "productionYear": 2013,
+        "hasWiFi": null,
+        "hasUSB": null,
+        "hasAC": false,
+        "model": "Solaris Urbino III 18",
+        "isArchived": true,
+        "status": "plateChanged",
+        "equipmentSourceUrl": "https://dziennik.walbrzych.pl/goraco-i-duszno-w-autobusach-nie-ma-co-liczyc-ze-bedzie-lepiej/",
+        "serialNumber": "11842",
+        "builtDate": "2013",
+        "since": "2013",
+        "until": "2021",
+        "remarks": "2021 to STA 2782A"
+      }
+    ],
+    "405": [
+      {
+        "licensePlate": "SM 1415A",
+        "driveType": "diesel",
+        "productionYear": 2013,
+        "hasWiFi": null,
+        "hasUSB": null,
+        "hasAC": false,
+        "model": "Solaris Urbino III 18",
+        "isArchived": false,
+        "status": "inOperation",
+        "equipmentSourceUrl": "https://dziennik.walbrzych.pl/goraco-i-duszno-w-autobusach-nie-ma-co-liczyc-ze-bedzie-lepiej/",
+        "serialNumber": "11868",
+        "builtDate": "2013",
+        "since": "2019",
+        "remarks": "2019 ex KR 872VA"
+      },
+      {
+        "licensePlate": "KR 872VA",
+        "driveType": "diesel",
+        "productionYear": 2013,
+        "hasWiFi": null,
+        "hasUSB": null,
+        "hasAC": false,
+        "model": "Solaris Urbino III 18",
+        "isArchived": true,
+        "status": "plateChanged",
+        "equipmentSourceUrl": "https://dziennik.walbrzych.pl/goraco-i-duszno-w-autobusach-nie-ma-co-liczyc-ze-bedzie-lepiej/",
+        "serialNumber": "11868",
+        "builtDate": "2013",
+        "since": "2013",
+        "until": "2019",
+        "remarks": "2019 to SM 1415A"
+      }
+    ],
+    "406": [
+      {
+        "licensePlate": "SM 6637C",
+        "driveType": "diesel",
+        "productionYear": 2016,
+        "hasWiFi": null,
+        "hasUSB": null,
+        "hasAC": null,
+        "model": "Solaris Urbino III 18",
+        "isArchived": false,
+        "status": "inOperation",
+        "equipmentSourceUrl": null,
+        "serialNumber": "16490",
+        "builtDate": "2016",
+        "since": "2025",
+        "remarks": "2025 ex 411; 2024 ex Mysłowice, 501; 2021 ex KR 4S773"
+      },
+      {
+        "licensePlate": "WPR 8746P",
+        "driveType": "CNG",
+        "productionYear": 2010,
+        "hasWiFi": null,
+        "hasUSB": null,
+        "hasAC": null,
+        "model": "Mercedes-Benz O530 Citaro Facelift G CNG",
+        "isArchived": true,
+        "status": "scrapped",
+        "equipmentSourceUrl": null,
+        "serialNumber": "118832",
+        "builtDate": "2010",
+        "since": "20.06.2022",
+        "until": "2025",
+        "scrapped": "2025",
+        "remarks": "20.06.2022 ex Pruszków, W2 506W; 12.2021 ex Linz, 339 / L-755 IH"
+      }
+    ],
+    "501": [
+      {
+        "licensePlate": "STA 88102",
+        "driveType": "diesel",
+        "productionYear": 2013,
+        "hasWiFi": null,
+        "hasUSB": null,
+        "hasAC": false,
+        "model": "Solaris Urbino III 8,9 LE",
+        "isArchived": false,
+        "status": "inOperation",
+        "equipmentSourceUrl": "https://dziennik.walbrzych.pl/goraco-i-duszno-w-autobusach-nie-ma-co-liczyc-ze-bedzie-lepiej/",
+        "serialNumber": "11843",
+        "builtDate": "2013",
+        "since": "2019",
+        "remarks": "2019 ex KR 848VA"
+      },
+      {
+        "licensePlate": "KR 848VA",
+        "driveType": "diesel",
+        "productionYear": 2013,
+        "hasWiFi": null,
+        "hasUSB": null,
+        "hasAC": false,
+        "model": "Solaris Urbino III 8,9 LE",
+        "isArchived": true,
+        "status": "plateChanged",
+        "equipmentSourceUrl": "https://dziennik.walbrzych.pl/goraco-i-duszno-w-autobusach-nie-ma-co-liczyc-ze-bedzie-lepiej/",
+        "serialNumber": "11843",
+        "builtDate": "2013",
+        "since": "2013",
+        "until": "2019",
+        "remarks": "2019 to STA 88102"
+      }
+    ],
+    "502": [
+      {
+        "licensePlate": "SK 757YU",
+        "driveType": "diesel",
+        "productionYear": 2023,
+        "hasWiFi": null,
+        "hasUSB": null,
+        "hasAC": null,
+        "model": "Anadolu Isuzu NovoCiti Life",
+        "isArchived": false,
+        "status": "inOperation",
+        "equipmentSourceUrl": null,
+        "serialNumber": "204",
+        "builtDate": "2023",
+        "since": "2025",
+        "remarks": "2025 ex Zendek, 2337; 2025 ex 5552"
+      },
+      {
+        "licensePlate": "KR 747UF",
+        "driveType": "diesel",
+        "productionYear": 2013,
+        "hasWiFi": null,
+        "hasUSB": null,
+        "hasAC": false,
+        "model": "Solaris Urbino III 8,9 LE",
+        "isArchived": true,
+        "status": "transferredToAnotherCity",
+        "equipmentSourceUrl": "https://dziennik.walbrzych.pl/goraco-i-duszno-w-autobusach-nie-ma-co-liczyc-ze-bedzie-lepiej/",
+        "serialNumber": "11845",
+        "builtDate": "2013",
+        "since": "03.2013",
+        "until": "2022",
+        "remarks": "17.10.2023 to Budapest, AA MD-171"
+      },
+      {
+        "licensePlate": "WGM 02230",
+        "driveType": "diesel",
+        "productionYear": 2016,
+        "hasWiFi": null,
+        "hasUSB": null,
+        "hasAC": null,
+        "model": "Solaris Urbino III 8,9 LE",
+        "isArchived": true,
+        "status": "transferredToAnotherCity",
+        "equipmentSourceUrl": null,
+        "serialNumber": "16296",
+        "builtDate": "2016",
+        "since": "2024",
+        "launched": "2024",
+        "halted": "2024",
+        "until": "2024",
+        "remarks": "21.04.2024 ex Radomsko; 03.2024 ex Żagań; 2024 ex Warsaw; 01.2024 ex Oborniki; 12.2023 ex Warsaw, 9247. 2026 to Grodzisk Mazowiecki, 622; 01.04.2026 to Gostynin, 622"
+      }
+    ],
+    "503": [
+      {
+        "licensePlate": "SZO 76J5",
+        "driveType": "diesel",
+        "productionYear": 2013,
+        "hasWiFi": null,
+        "hasUSB": null,
+        "hasAC": false,
+        "model": "Solaris Urbino III 8,9 LE",
+        "isArchived": false,
+        "status": "inOperation",
+        "equipmentSourceUrl": "https://dziennik.walbrzych.pl/goraco-i-duszno-w-autobusach-nie-ma-co-liczyc-ze-bedzie-lepiej/",
+        "serialNumber": "11844",
+        "builtDate": "2013",
+        "since": "2018",
+        "remarks": "2018 ex KR 046UF"
+      },
+      {
+        "licensePlate": "KR 046UF",
+        "driveType": "diesel",
+        "productionYear": 2013,
+        "hasWiFi": null,
+        "hasUSB": null,
+        "hasAC": false,
+        "model": "Solaris Urbino III 8,9 LE",
+        "isArchived": true,
+        "status": "plateChanged",
+        "equipmentSourceUrl": "https://dziennik.walbrzych.pl/goraco-i-duszno-w-autobusach-nie-ma-co-liczyc-ze-bedzie-lepiej/",
+        "serialNumber": "11844",
+        "builtDate": "2013",
+        "remarks": "2018 to SZO 76J5"
+      }
+    ],
+    "unnumbered": [
+      {
+        "licensePlate": "WBR 141S",
+        "driveType": "diesel",
+        "productionYear": null,
+        "hasWiFi": null,
+        "hasUSB": null,
+        "hasAC": null,
+        "model": "Autosan H9-15",
+        "isArchived": true,
+        "status": "unknown",
+        "equipmentSourceUrl": null
+      },
+      {
+        "licensePlate": "WPR 7650P",
+        "driveType": "diesel",
+        "productionYear": 2022,
+        "hasWiFi": null,
+        "hasUSB": null,
+        "hasAC": null,
+        "model": "Mercedes-Benz Conecto III",
+        "isArchived": true,
+        "status": "transferredToAnotherCity",
+        "equipmentSourceUrl": null,
+        "serialNumber": "290405",
+        "builtDate": "2022",
+        "since": "07.2022",
+        "until": "08.2022",
+        "remarks": "07.2022 ex Świętochłowice, 0429; 06.2022 ex Sosnowiec, 2205. 08.2022 to Białystok, 509 / BI 509GN"
+      }
+    ],
+    "3": [
+      {
+        "licensePlate": "DB 4217A",
+        "driveType": "diesel",
+        "productionYear": 2012,
+        "hasWiFi": null,
+        "hasUSB": null,
+        "hasAC": null,
+        "model": "Autosan Sancity M09LE",
+        "isArchived": true,
+        "status": "transferredToAnotherCity",
+        "equipmentSourceUrl": null,
+        "serialNumber": "100",
+        "builtDate": "2012",
+        "since": "≥ 12.2012",
+        "until": "≥ 05.2013",
+        "remarks": "≥ 12.2012 ex MZUK. ≥ 05.2013 to Żagań, 3; 2017 to Raszyn, 31171 / WPR 95821; ≥ 03.2019 to Łomianki, 70 / WZ 705AC"
+      }
+    ],
+    "4": [
+      {
+        "licensePlate": "DB 4218A",
+        "driveType": "diesel",
+        "productionYear": 2012,
+        "hasWiFi": null,
+        "hasUSB": null,
+        "hasAC": null,
+        "model": "Autosan Sancity M09LE",
+        "isArchived": true,
+        "status": "transferredToAnotherCity",
+        "equipmentSourceUrl": null,
+        "serialNumber": "101",
+        "builtDate": "2012",
+        "since": "12.2012",
+        "until": "05.2013",
+        "remarks": "12.2012 ex MZUK. 05.2013 to Żagań, 4; 2017 to Raszyn, 31173 / WPR 95823; 03.2019 to Łomianki, 71 / WZ 706AC"
+      }
+    ],
+    "5": [
+      {
+        "licensePlate": "DB 4905A",
+        "driveType": "diesel",
+        "productionYear": 2012,
+        "hasWiFi": null,
+        "hasUSB": null,
+        "hasAC": null,
+        "model": "Autosan Sancity M09LE",
+        "isArchived": true,
+        "status": "transferredToAnotherCity",
+        "equipmentSourceUrl": null,
+        "serialNumber": "104",
+        "builtDate": "2012",
+        "since": "12.2012",
+        "remarks": "12.2012 ex MZUK. 05.2013 to Żagań, 2; 2017 to Raszyn, 31172 / WPR 95822; 04.2019 to Grodzisk Mazowiecki, 90223 / WGM 63626; 2023 to 192"
+      }
+    ],
+    "7": [
+      {
+        "licensePlate": "SZO 28VL",
+        "driveType": "diesel",
+        "productionYear": 1998,
+        "hasWiFi": null,
+        "hasUSB": null,
+        "hasAC": null,
+        "model": "MAN A20 NÜ313",
+        "isArchived": true,
+        "status": "transferredToAnotherCity",
+        "equipmentSourceUrl": null,
+        "serialNumber": "209",
+        "builtDate": "05.1998",
+        "since": "2012",
+        "until": "2013",
+        "remarks": "2012 ex Żory, 5 / SK 1905P; 2010 ex 18; 2008 ex Bremen, 483 / OS-A 5323. 2013 to Świerklaniec, 083 / STA 27412"
+      }
+    ],
+    "8": [
+      {
+        "licensePlate": "SM 60117",
+        "driveType": "diesel",
+        "productionYear": 2007,
+        "hasWiFi": null,
+        "hasUSB": null,
+        "hasAC": null,
+        "model": "Irisbus Citelis 12M",
+        "isArchived": true,
+        "status": "transferredToAnotherCity",
+        "equipmentSourceUrl": null,
+        "serialNumber": "101",
+        "builtDate": "2007",
+        "since": "≥ 2012",
+        "remarks": "≥ 2012 ex Mysłowice, 437; 2012 ex Bydgoszcz, B761 / WND 93TN. 2016 to Mysłowice, 18; 2018 to 28"
+      }
+    ],
+    "9": [
+      {
+        "licensePlate": "WR 5389L",
+        "driveType": "diesel",
+        "productionYear": 1996,
+        "hasWiFi": null,
+        "hasUSB": null,
+        "hasAC": null,
+        "model": "MAN A10 NL222",
+        "isArchived": true,
+        "status": "transferredToAnotherCity",
+        "equipmentSourceUrl": null,
+        "serialNumber": "2742",
+        "builtDate": "1996",
+        "since": "2012",
+        "remarks": "2009 ex Essen, E-SL 8833; 2007 ex Bielefeld, 619 / BI-AA 619. 2016 to Częstochowa, 401 / SC 7720S"
+      }
+    ],
+    "11": [
+      {
+        "licensePlate": "GD 841AJ",
+        "driveType": "diesel",
+        "productionYear": 2000,
+        "hasWiFi": null,
+        "hasUSB": null,
+        "hasAC": null,
+        "model": "MAN A21 NL223",
+        "isArchived": true,
+        "status": "transferredToAnotherCity",
+        "equipmentSourceUrl": null,
+        "serialNumber": "860",
+        "builtDate": "2000",
+        "since": "12.2012",
+        "remarks": "12.2012 ex Bytom, 59; 2010 ex Wrocław, 2007 / DW 301EC; 2010 ex GA 1703E; 2006 ex Łódź, 2007 / EL 18406. 03.2013 to Bytom, 59; 2014 to TBU 5X39"
+      }
+    ],
+    "12": [
+      {
+        "licensePlate": "SZO 1S62",
+        "driveType": "diesel",
+        "productionYear": 2002,
+        "hasWiFi": null,
+        "hasUSB": null,
+        "hasAC": false,
+        "model": "Solaris Urbino II 12",
+        "isArchived": true,
+        "status": "renumberedOrTransferredWithinCity",
+        "equipmentSourceUrl": "https://dziennik.walbrzych.pl/goraco-i-duszno-w-autobusach-nie-ma-co-liczyc-ze-bedzie-lepiej/",
+        "serialNumber": "1127",
+        "builtDate": "2002",
+        "since": "2012",
+        "until": "2012",
+        "remarks": "2012 ex Bolechowo-Osiedle; 2011 ex Tychy, 177 / ST 17727. ≥ 2012 to 325"
+      }
+    ],
+    "221": [
+      {
+        "licensePlate": "DB 52394",
+        "driveType": "diesel",
+        "productionYear": 1997,
+        "hasWiFi": null,
+        "hasUSB": null,
+        "hasAC": null,
+        "model": "Neoplan N4016TD (PL)",
+        "isArchived": true,
+        "status": "scrapped",
+        "equipmentSourceUrl": null,
+        "builtDate": "1997",
+        "since": "2012",
+        "scrapped": "2013",
+        "remarks": "2012 ex DB 10221; 2011 ex MPK; 2001 ex WHA 2169"
+      }
+    ],
+    "231": [
+      {
+        "licensePlate": "DB 68618",
+        "driveType": "CNG",
+        "productionYear": 2001,
+        "hasWiFi": null,
+        "hasUSB": null,
+        "hasAC": null,
+        "model": "Jelcz 120M CNG",
+        "isArchived": true,
+        "status": "scrapped",
+        "equipmentSourceUrl": null,
+        "serialNumber": "1252",
+        "builtDate": "2001",
+        "since": "2012",
+        "scrapped": "2013",
+        "remarks": "2012 ex MZUK; 2011 ex MPK; 2008 ex DW 5984K; 2004 ex Grodzisk Mazowiecki, A566 / WI 24253; 2001 ex 10021"
+      }
+    ],
+    "232": [
+      {
+        "licensePlate": "DB 64403",
+        "driveType": "CNG",
+        "productionYear": 2001,
+        "hasWiFi": null,
+        "hasUSB": null,
+        "hasAC": null,
+        "model": "Jelcz 120M CNG",
+        "isArchived": true,
+        "status": "transferredToAnotherCity",
+        "equipmentSourceUrl": null,
+        "serialNumber": "1233",
+        "builtDate": "2001",
+        "since": "2012",
+        "remarks": "2012 ex MZUK; 2011 ex MPK; 2008 ex DW 6948K; 2004 ex Grodzisk Mazowiecki, A551 / WI 23587; 2001 ex 10006. 2013 to Gliwice"
+      }
+    ],
+    "233": [
+      {
+        "licensePlate": "DB 65639",
+        "driveType": "CNG",
+        "productionYear": 2001,
+        "hasWiFi": null,
+        "hasUSB": null,
+        "hasAC": null,
+        "model": "Jelcz 120M CNG",
+        "isArchived": true,
+        "status": "transferredToAnotherCity",
+        "equipmentSourceUrl": null,
+        "serialNumber": "1253",
+        "builtDate": "2001",
+        "since": "2012",
+        "until": "2013",
+        "remarks": "2012 ex MZUK; 2011 ex MPK; 2008 ex DW 5986K; 2004 ex Grodzisk Mazowiecki, A561 / WI 23896; 2001 ex 10016"
+      }
+    ],
+    "258": [
+      {
+        "licensePlate": "DB 85799",
+        "driveType": "diesel",
+        "productionYear": 2005,
+        "hasWiFi": null,
+        "hasUSB": null,
+        "hasAC": null,
+        "model": "Karosa B961E.1970",
+        "isArchived": true,
+        "status": "scrapped",
+        "equipmentSourceUrl": null,
+        "serialNumber": "469",
+        "builtDate": "2005",
+        "since": "2012",
+        "scrapped": "2013",
+        "remarks": "2012 ex MZUK; 2011 ex MPK; 2010 ex PO 8774T"
+      }
+    ],
+    "259": [
+      {
+        "licensePlate": "DB 96376",
+        "driveType": "diesel",
+        "productionYear": 2006,
+        "hasWiFi": null,
+        "hasUSB": null,
+        "hasAC": null,
+        "model": "Karosa B961E.1970",
+        "isArchived": true,
+        "status": "scrapped",
+        "equipmentSourceUrl": null,
+        "serialNumber": "494",
+        "builtDate": "2006",
+        "since": "2012",
+        "scrapped": "2013",
+        "remarks": "2012 ex MZUK; 2011 ex MPK; 2011 ex PZ 4416A"
+      }
+    ],
+    "260": [
+      {
+        "licensePlate": "DB 96545",
+        "driveType": "diesel",
+        "productionYear": 2006,
+        "hasWiFi": null,
+        "hasUSB": null,
+        "hasAC": null,
+        "model": "Karosa B961E.1970",
+        "isArchived": true,
+        "status": "transferredToAnotherCity",
+        "equipmentSourceUrl": null,
+        "serialNumber": "495",
+        "builtDate": "2006",
+        "since": "2012",
+        "until": "2013",
+        "remarks": "2012 ex MZUK; 2011 ex MPK; 2011 ex PZ 4509A"
+      }
+    ],
+    "261": [
+      {
+        "licensePlate": "DB 96378",
+        "driveType": "diesel",
+        "productionYear": 2006,
+        "hasWiFi": null,
+        "hasUSB": null,
+        "hasAC": null,
+        "model": "Karosa B961E.1970",
+        "isArchived": true,
+        "status": "transferredToAnotherCity",
+        "equipmentSourceUrl": null,
+        "serialNumber": "496",
+        "builtDate": "2006",
+        "since": "2012",
+        "remarks": "2012 ex MZUK; 2011 ex MPK; 2011 ex PZ 4417A"
+      }
+    ],
+    "262": [
+      {
+        "licensePlate": "DB 96624",
+        "driveType": "diesel",
+        "productionYear": 2006,
+        "hasWiFi": null,
+        "hasUSB": null,
+        "hasAC": null,
+        "model": "Karosa B961E.1970",
+        "isArchived": true,
+        "status": "transferredToAnotherCity",
+        "equipmentSourceUrl": null,
+        "serialNumber": "497",
+        "builtDate": "2006",
+        "since": "2012",
+        "remarks": "2012 ex MZUK; 2011 ex MPK; 2011 ex PZ 4415A"
+      }
+    ],
+    "268": [
+      {
+        "licensePlate": "DB 54471",
+        "driveType": "CNG",
+        "productionYear": 2007,
+        "hasWiFi": null,
+        "hasUSB": null,
+        "hasAC": null,
+        "model": "Irisbus Citelis 12M CNG",
+        "isArchived": true,
+        "status": "transferredToAnotherCity",
+        "equipmentSourceUrl": null,
+        "serialNumber": "301836",
+        "builtDate": "2007",
+        "since": "2012",
+        "remarks": "2012 ex MZUK; 2011 ex MPK. 2013 to Mysłowice, 460 / SM 65041; 2014 to 15"
+      }
+    ],
+    "269": [
+      {
+        "licensePlate": "DB 54472",
+        "driveType": "CNG",
+        "productionYear": 2007,
+        "hasWiFi": null,
+        "hasUSB": null,
+        "hasAC": null,
+        "model": "Irisbus Citelis 12M CNG",
+        "isArchived": true,
+        "status": "transferredToAnotherCity",
+        "equipmentSourceUrl": null,
+        "serialNumber": "301850",
+        "builtDate": "2007",
+        "since": "2012",
+        "remarks": "2012 ex MZUK; 2011 ex MPK. 2013 to Mysłowice, 459 / SM 64807; 2015 to 12; 2018 to 459"
+      }
+    ],
+    "270": [
+      {
+        "licensePlate": "DB 54473",
+        "driveType": "CNG",
+        "productionYear": 2007,
+        "hasWiFi": null,
+        "hasUSB": null,
+        "hasAC": null,
+        "model": "Irisbus Citelis 12M CNG",
+        "isArchived": true,
+        "status": "transferredToAnotherCity",
+        "equipmentSourceUrl": null,
+        "serialNumber": "301853",
+        "builtDate": "2007",
+        "since": "2012",
+        "remarks": "2012 ex MZUK; 2011 ex MPK. 2013 to Mysłowice, 461 / SM 65219; 2014 to 14"
+      }
+    ],
+    "271": [
+      {
+        "licensePlate": "DB 70156",
+        "driveType": "diesel",
+        "productionYear": 2008,
+        "hasWiFi": null,
+        "hasUSB": null,
+        "hasAC": null,
+        "model": "Irisbus Citelis 12M",
+        "isArchived": true,
+        "status": "transferredToAnotherCity",
+        "equipmentSourceUrl": null,
+        "serialNumber": "307",
+        "builtDate": "2008",
+        "since": "2013",
+        "remarks": "2013 ex MZUK; 2011 ex MPK. 2014 to Żory, 51 / SK 037EP; ≥ 2014 to 50"
+      }
+    ],
+    "276": [
+      {
+        "licensePlate": "DB 70161",
+        "driveType": "diesel",
+        "productionYear": 2008,
+        "hasWiFi": null,
+        "hasUSB": null,
+        "hasAC": null,
+        "model": "Irisbus Citelis 12M",
+        "isArchived": true,
+        "status": "transferredToAnotherCity",
+        "equipmentSourceUrl": null,
+        "serialNumber": "306",
+        "builtDate": "2008",
+        "since": "2012",
+        "until": "2013",
+        "remarks": "2012 ex MZUK; 2011 ex MPK. 2013 to Żory, 24; 2016 to SZO 9J25; 2017 to Ruda Śląska, 7 / STA 61007; 2017 to SK 220LA; 2019 to Opatów, 533; 2020 to Ruda Śląska, 3"
+      }
+    ],
+    "278": [
+      {
+        "licensePlate": "PUK 2753",
+        "driveType": "diesel",
+        "productionYear": 1998,
+        "hasWiFi": null,
+        "hasUSB": null,
+        "hasAC": null,
+        "model": "MAN A10 NL222",
+        "isArchived": true,
+        "status": "transferredToAnotherCity",
+        "equipmentSourceUrl": null,
+        "serialNumber": "3519",
+        "builtDate": "1998",
+        "since": "2012",
+        "remarks": "2012 ex MZUK; 12.2011 ex MPK; 11.2011 ex Bełchatów, 03. 2013 to Bełchatów, 03"
+      }
+    ],
+    "279": [
+      {
+        "licensePlate": "EBE 38AL",
+        "driveType": "diesel",
+        "productionYear": 1998,
+        "hasWiFi": null,
+        "hasUSB": null,
+        "hasAC": null,
+        "model": "MAN A10 NL222",
+        "isArchived": true,
+        "status": "scrapped",
+        "equipmentSourceUrl": null,
+        "serialNumber": "15",
+        "builtDate": "1998",
+        "since": "2012",
+        "scrapped": "2013",
+        "remarks": "2012 ex MZUK; 2011 ex MPK; 2011 ex Bełchatów, 08; 2002 ex PUK 2758"
+      }
+    ],
+    "306": [
+      {
+        "licensePlate": "KR 682UF",
+        "driveType": "diesel",
+        "productionYear": 2013,
+        "hasWiFi": null,
+        "hasUSB": null,
+        "hasAC": false,
+        "model": "Solaris Urbino III 12",
+        "isArchived": true,
+        "status": "transferredToAnotherCity",
+        "equipmentSourceUrl": "https://dziennik.walbrzych.pl/goraco-i-duszno-w-autobusach-nie-ma-co-liczyc-ze-bedzie-lepiej/",
+        "serialNumber": "11828",
+        "builtDate": "2013",
+        "since": "2013",
+        "until": "2022",
+        "remarks": "2022 to Żory, 2247"
+      }
+    ],
+    "308": [
+      {
+        "licensePlate": "KR 730UF",
+        "driveType": "diesel",
+        "productionYear": 2013,
+        "hasWiFi": null,
+        "hasUSB": null,
+        "hasAC": false,
+        "model": "Solaris Urbino III 12",
+        "isArchived": true,
+        "status": "transferredToAnotherCity",
+        "equipmentSourceUrl": "https://dziennik.walbrzych.pl/goraco-i-duszno-w-autobusach-nie-ma-co-liczyc-ze-bedzie-lepiej/",
+        "serialNumber": "11827",
+        "builtDate": "2013",
+        "since": "2013",
+        "until": "2022",
+        "remarks": "2022 to Żory, 2248"
+      }
+    ],
+    "326": [
+      {
+        "licensePlate": "SK 732CF",
+        "driveType": "diesel",
+        "productionYear": 2006,
+        "hasWiFi": null,
+        "hasUSB": null,
+        "hasAC": null,
+        "model": "Solaris Urbino III 12",
+        "isArchived": true,
+        "status": "transferredToAnotherCity",
+        "equipmentSourceUrl": null,
+        "serialNumber": "1457",
+        "builtDate": "2006",
+        "since": "2013",
+        "remarks": "2013 ex Bytom, 15 / TBU 6N86; 2012 ex Oslo, 647 / DL 51936. 2018 to Zendek, STA 72620"
+      }
+    ],
+    "336": [
+      {
+        "licensePlate": "DB 1922K",
+        "driveType": "diesel",
+        "productionYear": 2013,
+        "hasWiFi": null,
+        "hasUSB": null,
+        "hasAC": null,
+        "model": "Solaris Urbino III 12",
+        "isArchived": true,
+        "status": "scrapped",
+        "equipmentSourceUrl": null,
+        "serialNumber": "11893",
+        "builtDate": "2013",
+        "since": "2022",
+        "until": "12.2025",
+        "scrapped": "2025",
+        "remarks": "01.2022 ex Karlsruhe, KA-HT 695"
+      }
+    ],
+    "346": [
+      {
+        "licensePlate": "WPR 5077N",
+        "driveType": "elektryczny",
+        "productionYear": 2018,
+        "hasWiFi": null,
+        "hasUSB": null,
+        "hasAC": null,
+        "model": "Mercedes-Benz eCitaro",
+        "isArchived": true,
+        "status": "transferredToAnotherCity",
+        "equipmentSourceUrl": null,
+        "serialNumber": "135821",
+        "builtDate": "2018",
+        "since": "2024",
+        "until": "2025",
+        "remarks": "03.2022 ex Wrocław, 5017; 01.03.2022 ex Gdynia, -; ≈ 09.2021 ex Lublin, 1715; 27.07.2021 ex Kraków, BE600; 19.05.2021 ex Grudziądz, 501; 07.05.2021 ex Gdynia, 5055; 16.04.2021 ex Kraków, PE600; 03.12.2020 ex Wejherowo, 801; 25.04.2020 ex Gdańsk, 3060; 25.02.2020 ex Gdynia, 5000; ≥ 02.2020 ex Warsaw, 9599; 2020 ex 9499; ≥ 01.2020 ex 943; 28.08.2019 ex Budapest, P-05619 18; ≥ 12.08.2019 ex Graz, NU-V 3003; 05.2019 ex Gdynia, 5000; 07.2019 ex Mannheim; ≥ 05.2019 ex Poznań, 1900; 04.2019 ex Mannheim. 2025 to Świerklaniec, 9270 / DJA 25038"
+      }
+    ],
+    "407": [
+      {
+        "licensePlate": "WPR 8743P",
+        "driveType": "CNG",
+        "productionYear": 2010,
+        "hasWiFi": null,
+        "hasUSB": null,
+        "hasAC": null,
+        "model": "Mercedes-Benz O530 Citaro Facelift G CNG",
+        "isArchived": true,
+        "status": "scrapped",
+        "equipmentSourceUrl": null,
+        "serialNumber": "118829",
+        "builtDate": "2010",
+        "since": "20.06.2022",
+        "until": "2025",
+        "scrapped": "2025",
+        "remarks": "20.06.2022 ex Pruszków, W2 507W; 12.2021 ex Linz, 336 / L-750 IH"
+      }
+    ],
+    "408": [
+      {
+        "licensePlate": "WPR 8741P",
+        "driveType": "CNG",
+        "productionYear": 2010,
+        "hasWiFi": null,
+        "hasUSB": null,
+        "hasAC": null,
+        "model": "Mercedes-Benz O530 Citaro Facelift G CNG",
+        "isArchived": true,
+        "status": "scrapped",
+        "equipmentSourceUrl": null,
+        "serialNumber": "118825",
+        "builtDate": "2010",
+        "since": "01.06.2022",
+        "until": "2025",
+        "scrapped": "2025",
+        "remarks": "01.06.2022 ex Pruszków, W2 518W; 12.2021 ex Linz, 332 / L-747 IH"
+      }
+    ],
+    "409": [
+      {
+        "licensePlate": "WPR 8740P",
+        "driveType": "CNG",
+        "productionYear": 2010,
+        "hasWiFi": null,
+        "hasUSB": null,
+        "hasAC": null,
+        "model": "Mercedes-Benz O530 Citaro Facelift G CNG",
+        "isArchived": true,
+        "status": "scrapped",
+        "equipmentSourceUrl": null,
+        "serialNumber": "118824",
+        "builtDate": "2010",
+        "since": "01.06.2022",
+        "until": "2025",
+        "scrapped": "2025",
+        "remarks": "01.06.2022 ex Pruszków, W2 517W; 12.2021 ex Linz, 331 / L-746 IH"
+      }
+    ],
+    "410": [
+      {
+        "licensePlate": "WPR 8749P",
+        "driveType": "CNG",
+        "productionYear": 2010,
+        "hasWiFi": null,
+        "hasUSB": null,
+        "hasAC": null,
+        "model": "Mercedes-Benz O530 Citaro Facelift G CNG",
+        "isArchived": true,
+        "status": "scrapped",
+        "equipmentSourceUrl": null,
+        "serialNumber": "118833",
+        "builtDate": "2010",
+        "since": "2023",
+        "until": "2025",
+        "scrapped": "2025",
+        "remarks": "2023 ex Katowice, 201; 2023 ex Pruszków; 01.06.2022 ex W2 505W; 12.2021 ex Linz, 340 / L-754 IH"
+      }
+    ],
+    "411": [
+      {
+        "licensePlate": "SM 6637C",
+        "driveType": "diesel",
+        "productionYear": 2016,
+        "hasWiFi": null,
+        "hasUSB": null,
+        "hasAC": null,
+        "model": "Solaris Urbino III 18",
+        "isArchived": true,
+        "status": "renumberedOrTransferredWithinCity",
+        "equipmentSourceUrl": null,
+        "serialNumber": "16490",
+        "builtDate": "2016",
+        "since": "2024",
+        "until": "2025",
+        "remarks": "2024 ex Mysłowice, 501; 2021 ex KR 4S773. 2025 to 406"
+      }
+    ]
+  }
+}
